@@ -1,0 +1,1961 @@
+﻿[
+    {
+        "card_name": "Hermes Conrad",
+        "number": 18,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "189"
+    },
+    {
+        "card_name": "Professor Hubert Farnsworth",
+        "number": 55,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "191"
+    },
+    {
+        "card_name": "Bender Bending Rodriguez",
+        "number": 64,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "190"
+    },
+    {
+        "card_name": "Turanga Leela",
+        "number": 117,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "192"
+    },
+    {
+        "card_name": "Philip J Fry",
+        "number": 142,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "193"
+    },
+    {
+        "card_name": "Action Delivery Force Assemble!",
+        "number": 3,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "159"
+    },
+    {
+        "card_name": "Amy Wong",
+        "number": 33,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "160"
+    },
+    {
+        "card_name": "Donbot, Legitimate Businessbot",
+        "number": 69,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "168"
+    },
+    {
+        "card_name": "Going All In",
+        "number": 100,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "177"
+    },
+    {
+        "card_name": "Abuela Rodriguez",
+        "number": 123,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "182"
+    },
+    {
+        "card_name": "Doomsday Device",
+        "number": 9,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "158"
+    },
+    {
+        "card_name": "Cubert Farnsworth",
+        "number": 38,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "162"
+    },
+    {
+        "card_name": "Mom, Corporate Overlord",
+        "number": 76,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "167"
+    },
+    {
+        "card_name": "LaBarbara Conrad",
+        "number": 103,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "173"
+    },
+    {
+        "card_name": "Horrible Gelatinous Blob",
+        "number": 137,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "180"
+    },
+    {
+        "card_name": "Dwight Conrad",
+        "number": 10,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "154"
+    },
+    {
+        "card_name": "Dr. John Zoidberg",
+        "number": 41,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "161"
+    },
+    {
+        "card_name": "Placeholder Black Rare 1",
+        "number": 79,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "170"
+    },
+    {
+        "card_name": "Lrrr, Omicronian Invader",
+        "number": 104,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "174"
+    },
+    {
+        "card_name": "Kif Kroker",
+        "number": 139,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "178"
+    },
+    {
+        "card_name": "Glab, DOOP President",
+        "number": 16,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "155"
+    },
+    {
+        "card_name": "The Hypnotoad",
+        "number": 47,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "163"
+    },
+    {
+        "card_name": "Placeholder Black Rare 2",
+        "number": 80,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "171"
+    },
+    {
+        "card_name": "Wheel of Robots",
+        "number": 119,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "176"
+    },
+    {
+        "card_name": "Lars Filmore",
+        "number": 140,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "181"
+    },
+    {
+        "card_name": "Pazuzu",
+        "number": 24,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "157"
+    },
+    {
+        "card_name": "Not Sure If...",
+        "number": 53,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "164"
+    },
+    {
+        "card_name": "Richard Nixon, Earth President",
+        "number": 85,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "166"
+    },
+    {
+        "card_name": "Yancy Fry, Sr.",
+        "number": 121,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "175"
+    },
+    {
+        "card_name": "Placeholder Green Rare",
+        "number": 143,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "183"
+    },
+    {
+        "card_name": "Reverend Lionel Preacherbot",
+        "number": 26,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "156"
+    },
+    {
+        "card_name": "Shut Up and Take My Money!",
+        "number": 59,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "165"
+    },
+    {
+        "card_name": "The Robot Devil",
+        "number": 87,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "169"
+    },
+    {
+        "card_name": "Zapp Brannigan",
+        "number": 122,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "172"
+    },
+    {
+        "card_name": "Scruffy the Janitor",
+        "number": 148,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "179"
+    },
+    {
+        "card_name": "Bender's Toolbox Torso",
+        "number": 4,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "97"
+    },
+    {
+        "card_name": "The Big Brain",
+        "number": 34,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "104"
+    },
+    {
+        "card_name": "Abner Doubledeal",
+        "number": 63,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "113"
+    },
+    {
+        "card_name": "300 Big Boys",
+        "number": 93,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "127"
+    },
+    {
+        "card_name": "Arachneon",
+        "number": 125,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "134"
+    },
+    {
+        "card_name": "Chief Singing Wind",
+        "number": 7,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "92"
+    },
+    {
+        "card_name": "Blorgulax",
+        "number": 35,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "108"
+    },
+    {
+        "card_name": "Cash for Bones!",
+        "number": 68,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "119"
+    },
+    {
+        "card_name": "The Borax Kid",
+        "number": 95,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "125"
+    },
+    {
+        "card_name": "Barbados Slim",
+        "number": 126,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "135"
+    },
+    {
+        "card_name": "Delayed Teleportation Beam",
+        "number": 8,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "99"
+    },
+    {
+        "card_name": "Consult the Soulmate App",
+        "number": 37,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "109"
+    },
+    {
+        "card_name": "Inez Wong",
+        "number": 73,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "112"
+    },
+    {
+        "card_name": "Clamps",
+        "number": 97,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "124"
+    },
+    {
+        "card_name": "Beneficially Parasitic Worms",
+        "number": 127,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "137"
+    },
+    {
+        "card_name": "Electro-Tank Deployment",
+        "number": 11,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "98"
+    },
+    {
+        "card_name": "Dr. Cahill",
+        "number": 40,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "101"
+    },
+    {
+        "card_name": "Larry, the Second Son",
+        "number": 74,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "110"
+    },
+    {
+        "card_name": "Igner, the Dumb Son",
+        "number": 102,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "120"
+    },
+    {
+        "card_name": "Commune with Old Folks",
+        "number": 130,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "139"
+    },
+    {
+        "card_name": "Elzar, Celebrity Chef",
+        "number": 12,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "91"
+    },
+    {
+        "card_name": "Ethan Bubblegum Tate",
+        "number": 42,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "103"
+    },
+    {
+        "card_name": "Leo Wong",
+        "number": 75,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "111"
+    },
+    {
+        "card_name": "Morbo, Anchor Alien",
+        "number": 106,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "123"
+    },
+    {
+        "card_name": "Crushinator",
+        "number": 131,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "136"
+    },
+    {
+        "card_name": "Linda van Schoonhoven",
+        "number": 19,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "90"
+    },
+    {
+        "card_name": "Evil? Twin",
+        "number": 43,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "107"
+    },
+    {
+        "card_name": "Project Satan, Were-Car",
+        "number": 81,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "116"
+    },
+    {
+        "card_name": "Peristent Ignition",
+        "number": 112,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "128"
+    },
+    {
+        "card_name": "Hattie McDoogal",
+        "number": 136,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "131"
+    },
+    {
+        "card_name": "Mrs. Fry, Distant But Loving",
+        "number": 22,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "95"
+    },
+    {
+        "card_name": "Officer URL",
+        "number": 54,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "105"
+    },
+    {
+        "card_name": "Randy Munchnik",
+        "number": 82,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "115"
+    },
+    {
+        "card_name": "Rock Alien",
+        "number": 114,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "129"
+    },
+    {
+        "card_name": "Joey Mousepad",
+        "number": 138,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "132"
+    },
+    {
+        "card_name": "Officer Smitty",
+        "number": 23,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "93"
+    },
+    {
+        "card_name": "Professor Katz",
+        "number": 56,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "102"
+    },
+    {
+        "card_name": "Restore the Backup from Hell",
+        "number": 84,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "117"
+    },
+    {
+        "card_name": "Silicon Red",
+        "number": 115,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "126"
+    },
+    {
+        "card_name": "Seymour Asses",
+        "number": 149,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "133"
+    },
+    {
+        "card_name": "Tinny Tim",
+        "number": 30,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "94"
+    },
+    {
+        "card_name": "Raoul Inglis",
+        "number": 57,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "106"
+    },
+    {
+        "card_name": "Robot Santa",
+        "number": 88,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "114"
+    },
+    {
+        "card_name": "Slurms MacKenzie",
+        "number": 116,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "121"
+    },
+    {
+        "card_name": "Turanga Munda",
+        "number": 151,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "130"
+    },
+    {
+        "card_name": "Yancy Fry, Unlucky Brother",
+        "number": 32,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "96"
+    },
+    {
+        "card_name": "Walt, the Genius Son",
+        "number": 62,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "100"
+    },
+    {
+        "card_name": "Sudden Evil Turn",
+        "number": 90,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "118"
+    },
+    {
+        "card_name": "Turanga Morris",
+        "number": 118,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "122"
+    },
+    {
+        "card_name": "Vine Crush",
+        "number": 152,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "138"
+    },
+    {
+        "card_name": "Blecch and Blazucchi",
+        "number": 5,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "Cheap Robot Disguise",
+        "number": 36,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "Bone Vampire Hatchling",
+        "number": 65,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "Aggresive Kill-bots",
+        "number": 94,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "44"
+    },
+    {
+        "card_name": "Amazonians",
+        "number": 124,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "57"
+    },
+    {
+        "card_name": "Buggalo Herd",
+        "number": 6,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "Dr Perception",
+        "number": 39,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "Boxy Robot",
+        "number": 66,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "Bumble",
+        "number": 96,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "51"
+    },
+    {
+        "card_name": "Bliss and Groovestick Waterfall",
+        "number": 128,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "55"
+    },
+    {
+        "card_name": "Encase in Diamondium",
+        "number": 13,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "Expression of Disgust",
+        "number": 44,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "Brain Slug Infection",
+        "number": 67,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "34"
+    },
+    {
+        "card_name": "Energy Being",
+        "number": 98,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "46"
+    },
+    {
+        "card_name": "Claw-Plach",
+        "number": 129,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "60"
+    },
+    {
+        "card_name": "Flexo",
+        "number": 14,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "Freeze in a Tube",
+        "number": 45,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "24"
+    },
+    {
+        "card_name": "Grunka Lunkas",
+        "number": 70,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "29"
+    },
+    {
+        "card_name": "Free Waterfall, Sr.",
+        "number": 99,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "42"
+    },
+    {
+        "card_name": "D-roids",
+        "number": 132,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "61"
+    },
+    {
+        "card_name": "Ghost in the Machine",
+        "number": 15,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "Hoverfish",
+        "number": 46,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "25"
+    },
+    {
+        "card_name": "Hedonismbot",
+        "number": 71,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "Hutch Waterfall",
+        "number": 101,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "41"
+    },
+    {
+        "card_name": "El Chupanibre",
+        "number": 133,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "52"
+    },
+    {
+        "card_name": "Harold Zoid",
+        "number": 17,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "Infosquito",
+        "number": 48,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "Hire a Temp",
+        "number": 72,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "Madhatterbot",
+        "number": 105,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "47"
+    },
+    {
+        "card_name": "Free Waterfall, Jr.",
+        "number": 134,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "53"
+    },
+    {
+        "card_name": "Lovey Bear Factory",
+        "number": 20,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "Josh Gedgie",
+        "number": 49,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "Murder Spree",
+        "number": 77,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "Neptunian Yeti",
+        "number": 107,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "45"
+    },
+    {
+        "card_name": "Frida Waterfall, Eco-Feminista",
+        "number": 135,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "54"
+    },
+    {
+        "card_name": "Lucy Liu-Bot",
+        "number": 21,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "Matcluck, Hyper-Chicken",
+        "number": 50,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "The Pain Monster",
+        "number": 78,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "35"
+    },
+    {
+        "card_name": "Nine, Madfellow",
+        "number": 108,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "40"
+    },
+    {
+        "card_name": "Leg Mutant's Kick",
+        "number": 141,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "64"
+    },
+    {
+        "card_name": "Petunia",
+        "number": 25,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "The Nasty in the Pasty",
+        "number": 51,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "The Reanimator",
+        "number": 83,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "36"
+    },
+    {
+        "card_name": "Old Man Waterfall",
+        "number": 109,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "43"
+    },
+    {
+        "card_name": "Popplers",
+        "number": 144,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "63"
+    },
+    {
+        "card_name": "Robot Santa's Elves",
+        "number": 27,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "Nectar Pump Up",
+        "number": 52,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "Roberto",
+        "number": 86,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "32"
+    },
+    {
+        "card_name": "Parasitical Pump Up",
+        "number": 110,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "49"
+    },
+    {
+        "card_name": "Refreshmentbot",
+        "number": 145,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "59"
+    },
+    {
+        "card_name": "Spheroid Aliens",
+        "number": 28,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "Robotic Body Replacement",
+        "number": 58,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "Space Bees",
+        "number": 89,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "Perfectly Mirrored Combat",
+        "number": 111,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "50"
+    },
+    {
+        "card_name": "Robotic Upgrade",
+        "number": 146,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "62"
+    },
+    {
+        "card_name": "Sunset Squad Hearse",
+        "number": 29,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "Trisolian Royal Guard",
+        "number": 60,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "Swamp Hag",
+        "number": 91,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "28"
+    },
+    {
+        "card_name": "Robot Santa's Heavy Artillery",
+        "number": 113,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "48"
+    },
+    {
+        "card_name": "Sal, Blue Collar Worker",
+        "number": 147,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "56"
+    },
+    {
+        "card_name": "Tornado in a Jar",
+        "number": 31,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "Umbriel, Atlanta Belle",
+        "number": 61,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "That Guy",
+        "number": 92,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "Wild Children",
+        "number": 120,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "39"
+    },
+    {
+        "card_name": "Slurm Queen",
+        "number": 150,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "58"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "Hermes, Grade 36 Bureaucrat",
+        "number": 168,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "144"
+    },
+    {
+        "card_name": "Bender the Infinite",
+        "number": 157,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "145"
+    },
+    {
+        "card_name": "Billionaire Bot",
+        "number": 158,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "146"
+    },
+    {
+        "card_name": "Fry, Man Out of Time",
+        "number": 165,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "147"
+    },
+    {
+        "card_name": "The Grand Midwife",
+        "number": 166,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "148"
+    },
+    {
+        "card_name": "Morgan Proctor, Grade 19",
+        "number": 171,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "65"
+    },
+    {
+        "card_name": "Dr. Ogden Wernstrom",
+        "number": 162,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "66"
+    },
+    {
+        "card_name": "Nudar, Grand Scammer",
+        "number": 172,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "67"
+    },
+    {
+        "card_name": "Digby, Nibblonian Chauffeur",
+        "number": 160,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "68"
+    },
+    {
+        "card_name": "Father Changstein El-Gamal",
+        "number": 163,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "69"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Fishy Joe",
+        "number": 164,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "149"
+    },
+    {
+        "card_name": "Prof. Farnsworth, Inventor",
+        "number": 173,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "150"
+    },
+    {
+        "card_name": "Vyolet",
+        "number": 176,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "151"
+    },
+    {
+        "card_name": "Leela, Blernsball Beaner",
+        "number": 169,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "152"
+    },
+    {
+        "card_name": "Dr. Banjo",
+        "number": 161,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "153"
+    },
+    {
+        "card_name": "Vogel, Orphanarium Warden",
+        "number": 175,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "70"
+    },
+    {
+        "card_name": "Scoop Chang, Journeyman Journalist",
+        "number": 174,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "71"
+    },
+    {
+        "card_name": "Mayor C. Randall Poopenmeyer",
+        "number": 170,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "72"
+    },
+    {
+        "card_name": "Calculon, Soap Opera Actor",
+        "number": 159,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "73"
+    },
+    {
+        "card_name": "Guenter, Hyper-Intelligent",
+        "number": 167,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "74"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Lord Nibbler",
+        "number": 154,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "195"
+    },
+    {
+        "card_name": "Momon",
+        "number": 155,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "196"
+    },
+    {
+        "card_name": "Yivo",
+        "number": 156,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "198"
+    },
+    {
+        "card_name": "The Last Encyclopod",
+        "number": 153,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "197"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->colorless",
+    {
+        "card_name": "The White Hole",
+        "number": 2,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "199"
+    },
+    {
+        "card_name": "Bessie, Planet Express Ship",
+        "number": 177,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "194"
+    },
+    {
+        "card_name": "Destructor",
+        "number": 179,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "187"
+    },
+    {
+        "card_name": "The Forwards Time Machine",
+        "number": 182,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "186"
+    },
+    {
+        "card_name": "Placeholder Artifact Rare",
+        "number": 184,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "185"
+    },
+    {
+        "card_name": "The Nimbus",
+        "number": 187,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "188"
+    },
+    {
+        "card_name": "The Die of Power",
+        "number": 180,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "141"
+    },
+    {
+        "card_name": "Digital Finger Blaster",
+        "number": 181,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "142"
+    },
+    {
+        "card_name": "Scooty-Puff Sr",
+        "number": 185,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "140"
+    },
+    {
+        "card_name": "The Neutral President",
+        "number": 1,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "89"
+    },
+    {
+        "card_name": "Da Vinci Spacecraft",
+        "number": 178,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "85"
+    },
+    {
+        "card_name": "Nibblonian Attack Ships",
+        "number": 183,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "86"
+    },
+    {
+        "card_name": "Statue of Remembrance",
+        "number": 186,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "87"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Central Bureaucracy",
+        "number": 190,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "75"
+    },
+    {
+        "card_name": "Sewers of New New York",
+        "number": 197,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "76"
+    },
+    {
+        "card_name": "Robot Hell",
+        "number": 196,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "77"
+    },
+    {
+        "card_name": "Squatter's Corners, WV",
+        "number": 198,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "78"
+    },
+    {
+        "card_name": "Cavern on the Green",
+        "number": 189,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "79"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Cave of Hopelessness",
+        "number": 188,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "80"
+    },
+    {
+        "card_name": "Planet Express Building",
+        "number": 194,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "81"
+    },
+    {
+        "card_name": "Robot Graveyard",
+        "number": 195,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "82"
+    },
+    {
+        "card_name": "Sun City",
+        "number": 199,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "83"
+    },
+    {
+        "card_name": "Lo'ihi Island",
+        "number": 192,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "84"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Mom's Friendly Robot Factory",
+        "number": 193,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "184"
+    },
+    {
+        "card_name": "Eternium",
+        "number": 191,
+        "shape": "leveler",
+        "set": "FTR",
+        "rotated": false,
+        "position": "143"
+    },
+    {
+        "card_name": "Vibrant Cityscape",
+        "number": 200,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "88"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Plains",
+        "number": 202,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "200"
+    },
+    {
+        "card_name": "Island",
+        "number": 203,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "201"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 204,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "202"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 205,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "203"
+    },
+    {
+        "card_name": "Forest",
+        "number": 206,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "204"
+    },
+    {
+        "card_name": "Wastes",
+        "number": 201,
+        "shape": "normal",
+        "set": "FTR",
+        "rotated": false,
+        "position": "205"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->token",
+    {
+        "card_name": "Alien",
+        "number": 1,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "207"
+    },
+    {
+        "card_name": "Music",
+        "number": 2,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "220"
+    },
+    {
+        "card_name": "Universes Beyond: Futurama Archetypes",
+        "number": 3,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "221"
+    },
+    {
+        "card_name": "Clue",
+        "number": 12,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "217"
+    },
+    {
+        "card_name": "Food",
+        "number": 13,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "208"
+    },
+    {
+        "card_name": "Mutagen",
+        "number": 14,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "209"
+    },
+    {
+        "card_name": "Treasure",
+        "number": 15,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "206"
+    },
+    {
+        "card_name": "Weapon",
+        "number": 16,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "215"
+    },
+    {
+        "card_name": "Cat",
+        "number": 4,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "211"
+    },
+    {
+        "card_name": "Human",
+        "number": 5,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "216"
+    },
+    {
+        "card_name": "Toy",
+        "number": 6,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "214"
+    },
+    {
+        "card_name": "Alien Minion",
+        "number": 8,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "213"
+    },
+    {
+        "card_name": "Minion",
+        "number": 9,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "218"
+    },
+    {
+        "card_name": "Robot Minion 1-1",
+        "number": 10,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "212"
+    },
+    {
+        "card_name": "Insect",
+        "number": 11,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "219"
+    },
+    {
+        "card_name": "Robot Minion 3-1",
+        "number": 7,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "210"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]
