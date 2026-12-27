@@ -1825,11 +1825,11 @@
         "shape": "token",
         "set": "FTR",
         "rotated": false,
-        "position": "221"
+        "position": "222"
     },
     {
         "card_name": "Clue",
-        "number": 12,
+        "number": 13,
         "shape": "token",
         "set": "FTR",
         "rotated": false,
@@ -1837,7 +1837,7 @@
     },
     {
         "card_name": "Food",
-        "number": 13,
+        "number": 14,
         "shape": "token",
         "set": "FTR",
         "rotated": false,
@@ -1845,7 +1845,7 @@
     },
     {
         "card_name": "Mutagen",
-        "number": 14,
+        "number": 15,
         "shape": "token",
         "set": "FTR",
         "rotated": false,
@@ -1853,7 +1853,7 @@
     },
     {
         "card_name": "Treasure",
-        "number": 15,
+        "number": 16,
         "shape": "token",
         "set": "FTR",
         "rotated": false,
@@ -1861,7 +1861,7 @@
     },
     {
         "card_name": "Weapon",
-        "number": 16,
+        "number": 17,
         "shape": "token",
         "set": "FTR",
         "rotated": false,
@@ -1916,8 +1916,16 @@
         "position": "212"
     },
     {
-        "card_name": "Insect",
+        "card_name": "Officer",
         "number": 11,
+        "shape": "token",
+        "set": "FTR",
+        "rotated": false,
+        "position": "221"
+    },
+    {
+        "card_name": "Insect",
+        "number": 12,
         "shape": "token",
         "set": "FTR",
         "rotated": false,
@@ -1930,9 +1938,6 @@
         "set": "FTR",
         "rotated": false,
         "position": "210"
-    },
-    {
-        "card_name": "e"
     },
     {
         "card_name": "e"

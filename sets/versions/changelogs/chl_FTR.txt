@@ -1,4 +1,107 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Officer added.
+
+
+Dr. Cahill
+rules_text: Dr. Cahill enters with a time counter on it.
+Whenever one or more creatures you control deal combat damage to a player, time travel. [i](For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)[/i]
+Remove two time counters from Dr. Cahill: Scry 1, then draw a card. => Dr. Cahill enters with a time counter on it.
+Whenever one or more creatures you control deal combat damage to a player, time travel. [i](For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)[/i]
+Remove two time counters from Dr. Cahill: Surveil 1, then draw a card.
+
+Prof. Farnsworth, Inventor
+rules_text: Prowess
+Whenever an artifact or Scientist enters under your control, put a time counter on Prof. Farnsworth, Inventor.
+Remove two time counters from Prof. Farnsworth, Inventor: Draw a card. Activate only as a sorcery. => Prowess
+Whenever an artifact, Artificer, or Scientist enters under your control, put a time counter on Prof. Farnsworth, Inventor.
+Remove two time counters from Prof. Farnsworth, Inventor: Draw a card. Activate only as a sorcery.
+
+Amy Wong
+rules_text: When Amy Wong enters, create two tapped Treasure tokens.
+Amy Wong's power is equal to the number of artifacts you control.
+Whenever you sacrifice a treasure, time travel. [i](For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)[/i] => Partner with Kif Kroker [i](When this creature enters, target player may put Kif Kroker into their hand from their library, then shuffle.)[/i]
+When Amy Wong enters, create two tapped Treasure tokens.
+Amy Wong's power is equal to the number of artifacts you control.
+
+Kif Kroker
+type: Legendary Creature — Alien Soldier => Legendary Creature — Alien Officer
+cost: {G} => {2}{G}
+rules_text:  => Partner with Amy Wong
+Whenever Kif Kroker enters or attacks, create a Food token and a Mutagen token. [i](A Mutagen token is an artifact with “{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.”)[/i]
+Whenever you sacrifice a permanent, put a +1/+1 counter on target creature.
+pt:  => 2/3
+
+Scruffy the Janitor
+cost: {G} => {1}{G}
+rules_text:  => Vigilance
+Whenever a creature you control dies, create a Mutagen token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.”)[/i]
+When Scruffy the Janitor dies, you gain life equal to the amount of life you lost this turn.
+pt:  => 1/2
+
+Horrible Gelatinous Blob
+rules_text: Whenever a creature dealt damage by Horrible Gelatinous Blob this turn dies, create a token copy of it, except it isn't legendary. => Whenever a creature dealt damage by Horrible Gelatinous Blob this turn dies, create a token copy of that creature, except it isn't legendary.
+
+Abuela Rodriguez
+type: Legendary Creature — Robot => Legendary Artifact Creature — Robot
+cost: {G} => {1}{G}
+rules_text:  => Multikicker {1} [i](You may pay an additional {1} any number of times as you cast this spell.)[/i]
+When Abuela Rodriguez enters, create a number of Food tokens equal to the number of times she was kicked.
+Whenever an artifact you control dies, put a +1/+1 counter on Abuela Rodriguez.
+pt:  => 1/2
+
+Destructor
+rules_text:  => Trample
+When Destructor enters, destroy target permanent.
+Destructor attacks each combat if able.
+
+The Nimbus
+cost:  => {4}
+rules_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+
+ => Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)[/i]
+Whenever you attack, create a 1/1 red Officer creature token that's tapped and attacking.
+[level 8+] Flying
+Whenever [i]The Nimbus[/i] attacks, draw two cards, then discard a card. [8/8]
+
+special_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+
+ => Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)[/i]
+Whenever you attack, create a 1/1 red Officer creature token that's tapped and attacking.
+[level 8+] Flying
+Whenever [i]The Nimbus[/i] attacks, draw two cards, then discard a card. [8/8]
+
+
+Professor Hubert Farnsworth
+rules_text:  => Professor Hubert Farnsworth enters with a time counter on it.
+Whenever another artifact, Artificer, or Scientist you control enters, time travel. [i](For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)[/i]
+When Professor Hubert Farnsworth leaves the battlefield, draw a card for each time counter on him.
+
+Bessie, Planet Express Ship
+rules_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 5+] Flying
+ => Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 5+] Flying
+Whenever Bessie attacks, reveal cards from the top of your library until you reveal a land card. Put that card onto the battlefield and the rest on the bottom of your library in a random order. [4/4]
+
+special_text: Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 5+] Flying
+ => Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 5+] Flying
+Whenever Bessie attacks, reveal cards from the top of your library until you reveal a land card. Put that card onto the battlefield and the rest on the bottom of your library in a random order. [4/4]
+
+
+Lord Nibbler
+cost: {G}{W}{U} => {1}{G}{W}{U}
+rules_text:  => First strike, vigilance, ward {2}
+Whenever Lord Nibbler enters or attacks, reveal cards from the top of your library until you reveal an Alien creature. Put that card onto the battlefield and the rest on the bottom of your library in a random order.
+pt:  => 3/3
+
+Universes Beyond: Futurama Archetypes
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

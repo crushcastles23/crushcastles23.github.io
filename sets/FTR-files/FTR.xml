@@ -1,0 +1,3994 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>FTR</name>
+			<longname>Futurama</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-27</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Blecch and Blazucchi</name>
+			<text>Vigilance
+Whenever Blecch and Blazucchi enters or deals combat damage to a player, create a Food token.
+Whenever you sacrifice a Food, target creature gains lifelink until end of turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/0.jpg" num="5">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Insect Alien Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Harold Zoid</name>
+			<text>When Harold Zoid enters, put a time counter on target permanent you control.
+{1}, Remove a time counter from Harold Zoid: Destroy target artifact or enchantment.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/1.jpg" num="17">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Lobster Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flexo</name>
+			<text>Vigilance
+Whenever Flexo enters or attacks, tap up to one target creature.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/2.jpg" num="14">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Petunia</name>
+			<text>Vigilance
+When Petunia enters, put a +1/+1 counter on each other creature you control.
+Suspend 3—{1}{W} (Rather than cast this card from your hand, you may pay {1}{W} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/3.jpg" num="25">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Buggalo Herd</name>
+			<text>Lifelink
+Plainscycling {1} ({1}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/4.jpg" num="6">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lovey Bear Factory</name>
+			<text>At the beginning of your upkeep and whenever a nontoken creature you control enters, put a time counter on this artifact.
+Remove two time counters from this artifact: Create a 1/1 white Toy artifact creature token. Activate only during your turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/5.jpg" num="20">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Robot Santa&apos;s Elves</name>
+			<text>Whenever Robot Santa&apos;s Elves enters or attacks, choose one at random —
+• Create a 1/1 white Toy artifact creature.
+• Create a Weapon token. (It&apos;s an artifact with equip {2} and &quot;Equipped creature gets +1/+1.&quot;)
+• Create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/6.jpg" num="27">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Elf</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunset Squad Hearse</name>
+			<text>When this artifact enters, exile up to one target card from a graveyard.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+[level 2+] Flying
+Whenever this creature deals combat damage to a player, destroy target tapped creature you don&apos;t control. [2/2]</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/7.jpg" num="29">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Encase in Diamondium</name>
+			<text>Enchant artifact or creature
+Enchanted permanent is a Treasure artifact with &quot;{T}, Sacrifice this artifact: Add one mana of any color,&quot; and it loses all other abilities. (If it was a creature, it&apos;s no longer a creature.)
+Suspend 2—{W} (Rather than cast this card from your hand, you may pay {W} and exile it with two time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/8.jpg" num="13">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Spheroid Aliens</name>
+			<text>Bouncing of the First Kind — As long as it&apos;s your turn, this creature has flying.
+Bouncing of the Third Kind — Whenever this creature deals combat damage to a player, exile up to one target creature you control, then return that card to the battlefield under its owner&apos;s control.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/9.jpg" num="28">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ghost in the Machine</name>
+			<text>Choose one or both —
+• Return target creature card from your graveyard to the battlefield.
+• Return target artifact card from your graveyard to the battlefield.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/10.jpg" num="15">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lucy Liu-Bot</name>
+			<text>Multikicker {2}{W} (You may pay an additional {2}{W} any number of times as you cast this spell.)
+When you cast this spell, copy it for each time it was kicked. (The copies become tokens.)
+This creature gets +1/+1 for each other creature you control named Lucy Liu-Bot.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/11.jpg" num="21">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tornado in a Jar</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Choose one—
+• Tornado in a Jar deals X damage to target attacking or blocking creature, where X is two plus the number of times this spell was kicked.
+• Put a stun counter on up to X target artifacts or creatures, where X is two plus the number of times this spell was kicked.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/12.jpg" num="31">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Josh Gedgie</name>
+			<text>Prowess
+When Josh Gedgie dies, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)
+Suspend 2—{U} (Rather than cast this card from your hand, you may pay {U} and exile it with two time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/13.jpg" num="49">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Trisolian Royal Guard</name>
+			<text>Multikicker {2}{U} (You may pay an additional {2}{U} any number of times as you cast this spell.)
+When you cast this spell, copy it for each time it was kicked. (The copies become tokens.)
+This creature can&apos;t be blocked.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/14.jpg" num="60">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Ooze Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Matcluck, Hyper-Chicken</name>
+			<text>Flash
+Vigilance
+Whenever Matcluck enters, target creature you control gains hexproof until end of turn.
+{3}, Exile this card from your graveyard: Draw two cards, then discard a card. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/15.jpg" num="50">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Bird Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr Perception</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Vigilance
+When Dr Perception enters, put a stun counter on a number of target creatures equal to the number of times Dr Perception was kicked.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/16.jpg" num="39">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Doctor</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Umbriel, Atlanta Belle</name>
+			<text>Skulk (This creature can&apos;t be blocked by creatures with greater power.)
+Whenever Umbriel enters or deals combat damage to a player or planeswalker, draw a card, then discard a card.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/17.jpg" num="61">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mefolk Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Infosquito</name>
+			<text>Flying
+Islandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/18.jpg" num="48">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Nasty in the Pasty</name>
+			<text>Suspend 3—{U} (Rather than cast this card from your hand, you may pay {U} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost.)
+Time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)
+Draw a card.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/19.jpg" num="51">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Expression of Disgust</name>
+			<text>Choose one—
+• Counter target spell unless its controller pays {2}.
+• Return target nonland permanent to its owner&apos;s hand. If you controlled that permanent, draw a card.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/20.jpg" num="44">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Robotic Body Replacement</name>
+			<text>Choose one—
+• Target creature becomes an artifact creature with base power and toughness 1/1 and gains hexproof and &quot;This creature can&apos;t be blocked.&quot; until end of turn.
+• Target creature becomes an artifact creature with base power and toughness 4/4 until end of turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/21.jpg" num="58">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nectar Pump Up</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Put a +1/+1 counter on target creature you control. It gains flying until end of turn.
+Create a Mutagen token for each time this spell was kicked. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/22.jpg" num="52">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cheap Robot Disguise</name>
+			<text>Enchant creature
+Enchanted creature is an artifact in addition to its other types and is a Robot Citizen with base power and toughness 1/1. It has defender and loses all other abilities. (It also loses all other creature types.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/23.jpg" num="36">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Freeze in a Tube</name>
+			<text>Enchant creature
+When this Aura enters, tap enchanted creature.
+Enchanted creature doesn&apos;t untap during its controller&apos;s untap step.
+Sacrifice this Aura: Time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/24.jpg" num="45">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hoverfish</name>
+			<text>Flying
+Whenever a time counter is added or removed from a permanent you control or a card you own in exile, put a +1/+1 counter on this creature.
+{6}: Time travel (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/25.jpg" num="46">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Boxy Robot</name>
+			<text>Deathtouch
+When Boxy Robot dies, create a Treasure token.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/26.jpg" num="66">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bone Vampire Hatchling</name>
+			<text>Whenever a creature dies, put a +1/+1 counter on Bone Vampire Hatchling. This ability triggers only once each turn.
+Remove two +1/+1 counters from Bone Vampire Hatchling: Create a token copy of Bone Vampire Hatchling.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/27.jpg" num="65">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Swamp Hag</name>
+			<text>Menace
+Swampcycling {1} ({1}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/28.jpg" num="91">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grunka Lunkas</name>
+			<text>Menace
+When Grunka Lunkas dies, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
+A deck can have any number of cards named Grunka Lunkas.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/29.jpg" num="70">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Bard Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Space Bees</name>
+			<text>Multikicker {1}{B} (You may pay an additional {1}{B} any number of times as you cast this spell.)
+When you cast this spell, copy it for each time it was kicked. (The copies become tokens.)
+Flying, deathtouch</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/30.jpg" num="89">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>That Guy</name>
+			<text>Whenever That Guy enters or dies, create two tapped Treasure tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)
+That Guy&apos;s power is equal to the number of artifact tokens you control.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/31.jpg" num="92">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>*/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Roberto</name>
+			<text>Menace
+Whenever Roberto deals combat damage to a player, create a Treasure token.
+When Roberto dies, target creature gets -2/-2 until end of turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/32.jpg" num="86">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hedonismbot</name>
+			<text>Lifelink
+Whenever a non-Food permanent you control dies, create a Food token. This ability triggers only once each turn.
+Whenever you gain life, put a +1/+1 counter on Hedonismbot.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/33.jpg" num="71">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>0/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Brain Slug Infection</name>
+			<text>Multikicker {1}{B} (You may pay an additional {1}{B} any number of times as you cast this spell.)
+Target opponent reveals their hand. You choose a nonland card from it. That player discards that card. Then that player discards a card for each time this spell was kicked.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/34.jpg" num="67">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>The Pain Monster</name>
+			<text>Menace
+Suspend 4—{B} (Rather than cast this card from your hand, you may pay {B} and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/35.jpg" num="78">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Reanimator</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+This artifact enters with a time counter on it plus an additional time counter for each time it was kicked.
+{1}, {T}, Remove a time counter from this artifact: Return target creature card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/36.jpg" num="83">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Murder Spree</name>
+			<text>Multikicker {1}{B} (You may pay an additional {1}{B} any number of times as you cast this spell.)
+When you cast this spell, copy it for each time it was kicked. You may choose new targets for the copies.
+Destroy target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/37.jpg" num="77">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hire a Temp</name>
+			<text>Until end of turn, target creature has base power and toughness 1/1 and gains &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control with a +1/+1 counter on it.&quot;</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/38.jpg" num="72">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wild Children</name>
+			<text>Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)
+When you cast this spell, copy it for each time it was kicked. (The copies become tokens.)
+Haste
+When this creature dies, it deals 1 damage to target player.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/39.jpg" num="120">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nine, Madfellow</name>
+			<text>When Nine, Madfellow enters, exile the top card of your library. Until the end of your next turn, you may play that card.
+Paradox — Whenever you cast a spell from anywhere other than your hand, Nine, Madfellow deals 2 damage to up to one target creature.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/40.jpg" num="108">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hutch Waterfall</name>
+			<text>When Hutch Waterfall enters, you may discard a card or sacrifice an artifact. If you do, draw a card.
+When this creature dies, you may search your library for a creature card with Waterfall in its name not named Hutch Waterfall, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/41.jpg" num="101">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Free Waterfall, Sr.</name>
+			<text>When Free Waterfall, Sr. enters, it deals 2 damage to each opponent.
+When this creature dies, you may search your library for a creature card with Waterfall in its name not named Free Waterfall, Sr., reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/42.jpg" num="99">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Old Man Waterfall</name>
+			<text>When Old Man Waterfall enters, target creature you control gets +1/+1 and gains haste until end of turn.
+When this creature dies, you may search your library for a creature card with Waterfall in its name not named Old Man Waterfall, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/43.jpg" num="109">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aggresive Kill-bots</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+When Aggresive Kill-bots enters, it deals damage equal to the number of times it was kicked to target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/44.jpg" num="94">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot Soldier Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Neptunian Yeti</name>
+			<text>Menace
+Mountaincycling {1} ({1}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/45.jpg" num="107">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Yeti</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Energy Being</name>
+			<text>Prowess
+When Energy Being enters, exile the top three cards of your library. Until the end of your next turn, you may play those cards.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/46.jpg" num="98">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Madhatterbot</name>
+			<text>When Madhatterbot enters or deals combat damage to a player, choose one at random from among first strike, menace, prowess, and trample. Put a counter of that type on this creature. 
+Change Places — {3}: Move a counter from one target creature you control onto another target creature you control. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/47.jpg" num="105">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Robot Santa&apos;s Heavy Artillery</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Choose one —
+• Robot Santa&apos;s Heavy Artillery deals damage to each creature equal to one plus the number of times it was kicked.
+• Robot Santa&apos;s Heavy Artillery deals damage to target creature equal to one plus the number of times it was kicked times three.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/48.jpg" num="113">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Parasitical Pump Up</name>
+			<text>Target creature gets +2/+2 and gains menace until end of turn. 
+Create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/49.jpg" num="110">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Perfectly Mirrored Combat</name>
+			<text>Target creature deals damage to itself equal to its power.
+Draw a card.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/50.jpg" num="111">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bumble</name>
+			<text>Bumble deals 1 damage to each of up to three target creatures. Those creatures can&apos;t block this turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/51.jpg" num="96">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>El Chupanibre</name>
+			<text>Trample
+Forestcycling {1} ({1}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/52.jpg" num="133">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Mutant Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Free Waterfall, Jr.</name>
+			<text>When Free Waterfall, Jr. enters, put a +1/+1 counter on target creature.
+When this creature dies, you may search your library for a creature card with Waterfall in its name not named Free Waterfall, Jr., reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/53.jpg" num="134">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frida Waterfall, Eco-Feminista</name>
+			<text>{T}: Add {R} or {G}.
+When this creature dies, you may search your library for a creature card with Waterfall in its name not named Frida Waterfall, Eco-Feminista, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/54.jpg" num="135">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bliss and Groovestick Waterfall</name>
+			<text>When this creature enters, search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.
+When this creature dies, you may search your library for a creature card with Waterfall in its name not named Bliss and Groovestick Waterfall, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/55.jpg" num="128">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sal, Blue Collar Worker</name>
+			<text>Defender, trample
+Sal enters with three time counters on him.
+Remove a time counter from Sal: Sal can attack this turn as though it didn&apos;t have defender.
+When Sal dies, put his counters on target permanent you control.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/56.jpg" num="147">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Amazonians</name>
+			<text>Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)
+Trample
+Amazonians enters with a +1/+1 counter on it for each time it was kicked.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/57.jpg" num="124">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Giant</type>
+				<maintype>Creature</maintype>
+				<manacost>1GG</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Slurm Queen</name>
+			<text>Slurm Queen gets +1/+0 for each other creature you control with a counter on it.
+Whenever enters or attacks, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/58.jpg" num="150">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Worm</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Refreshmentbot</name>
+			<text>Deathtouch
+Whenever this creature enters or attacks, choose Food token or Mutagen token. Create a token of that type. (A Clue token is an artifact with &quot;{2}, {T}, Sacrifice this token: You gain 3 life.&quot; A Mutagen token is an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/59.jpg" num="145">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Claw-Plach</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Target creature you control gets +1/+1 until end of turn for each time this spell was kicked, then it fights target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/60.jpg" num="129">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>D-roids</name>
+			<text>When this artifact enters, you may activate one of its abilities without paying its cost.
+{1}, {T}, Sacrifice this artifact: Put a +1/+1 counter on target creature. If that creature is an artifact creature, put two +1/+1 counters on it instead. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/61.jpg" num="132">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Mutagen</type>
+				<maintype>Artifact</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Robotic Upgrade</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Enchant creature
+When this Aura enters, put a +1/+1 counter on enchanted creature for each time this Aura was kicked.
+Enchanted creature is a Robot artifact creature in addition to its other types and has trample.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/62.jpg" num="146">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Popplers</name>
+			<text>At the beginning of your upkeep, put a time counter on Popplers.
+{2}, {T}, Sacrifice Popplers: You gain 3 life. Put a +1/+1 counter on target creature.
+As long as Popplers has three or more time counters on it, it&apos;s a 2/2 Alien creature. (It&apos;s no longer an artifact.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/63.jpg" num="144">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Food</type>
+				<maintype>Artifact</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Leg Mutant&apos;s Kick</name>
+			<text>Choose one or both —
+• Target creature you control deals damage equal to its power to target creature you don&apos;t control.
+• The next time you would pay a kicker or multikicker cost this turn, you may pay {0} instead.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/64.jpg" num="141">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Morgan Proctor, Grade 19</name>
+			<text>The first creature to enter under each opponent&apos;s control each turn enters tapped.
+When Morgan Proctor, Grade 19 dies, draw a card.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/65.jpg" num="171">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/U</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. Ogden Wernstrom</name>
+			<text>When Dr. Ogden Wernstrom enters, create a 3/1 blue and black Robot Minion artifact creature with menace.
+Exile this card from your graveyard: Surveil 2. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/66.jpg" num="162">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/B</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nudar, Grand Scammer</name>
+			<text>Menace
+When Nudar, Grand Scammer enters, create a 1/1 black Alien Minion creature token with menace.
+Sacrifice another creature: Create a Treasure token. Activate only once each turn and only during your turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/67.jpg" num="172">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/R</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Digby, Nibblonian Chauffeur</name>
+			<text>Trample
+When Digby, Nibblonian Chauffeur enters, reveal cards from the top of your library until you reveal a land card. Put it onto the battlefield tapped and the rest on the bottom of your library in a random order.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/68.jpg" num="160">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Father Changstein El-Gamal</name>
+			<text>Whenever a creature you control enters, you gain 1 life.
+When Father Changstein El-Gamal dies, put a +1/+1 counter on target creature.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/69.jpg" num="163">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vogel, Orphanarium Warden</name>
+			<text>When Vogel enters and whenever you gain life, create a 1/1 white Human creature token. This ability triggers only once each turn.
+Creatures you control with power or toughness 1 or less have lifelink.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/70.jpg" num="175">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scoop Chang, Journeyman Journalist</name>
+			<text>Prowess
+When Scoop Chang enters, investigate.
+Whenever another player draws a card except for the for time each turn, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/71.jpg" num="174">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Detective</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mayor C. Randall Poopenmeyer</name>
+			<text>Whenever a creature you control dies, put a +1/+1 counter on another target creature. This ability triggers only once each turn.
+Whenever an artifact you control leaves the battlefield, each opponent loses 1 life. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/72.jpg" num="170">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Calculon, Soap Opera Actor</name>
+			<text>Lifelink
+Dramatic Pause — When Calculon enters, discard a card. At the beginning of your next end step, draw a card.
+When Calculon dies, it deals 2 damage to target creature or planeswalker.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/73.jpg" num="159">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Robot Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Guenter, Hyper-Intelligent</name>
+			<text>Whenever Guenter enters or attacks, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
+Whenever a creature you control with a counter on it deals combat damage to an opponent, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/74.jpg" num="167">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Monkey Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Central Bureaucracy</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {W} or {U}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/75.jpg" num="190">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sewers of New New York</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {U} or {B}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/76.jpg" num="197">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Robot Hell</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {B} or {R}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/77.jpg" num="196">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Squatter&apos;s Corners, WV</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {R} or {G}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/78.jpg" num="198">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Cavern on the Green</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {G} or {W}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/79.jpg" num="189">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Cave of Hopelessness</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {W} or {B}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/80.jpg" num="188">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Planet Express Building</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {U} or {R}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/81.jpg" num="194">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Robot Graveyard</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {B} or {G}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/82.jpg" num="195">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sun City</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {R} or {W}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/83.jpg" num="199">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Lo&apos;ihi Island</name>
+			<text>This land enters with a stun counter on it.
+{T}: Add {G} or {U}.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/84.jpg" num="192">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Da Vinci Spacecraft</name>
+			<text>When Da Vinci Spacecraft enters, create a Treasure token.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+[level 3+] Flying [3/3]</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/85.jpg" num="178">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nibblonian Attack Ships</name>
+			<text>When Nibblonian Attack Ships enters or deals damage to a player, create a colorless 1/1 Alien creature token.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+
+[level 3+] Flying [3/3]</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/86.jpg" num="183">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Statue of Remembrance</name>
+			<text>{T}: Add one mana of any color.
+{T}, Exile a card from your graveyard: Add two mana of any one color. Activate only once each turn.
+Suspend 2—{1} (Rather than cast this card from your hand, you may pay {1} and exile it with two time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost.)</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/87.jpg" num="186">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Vibrant Cityscape</name>
+			<text>{T}, Sacrifice Vibrant Cityscape: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/88.jpg" num="200">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>The Neutral President</name>
+			<text>When The Neutral President enters, search your library for a basic land card, reveal it, and put it into your hand. Then shuffle your library.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/89.jpg" num="1">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Linda van Schoonhoven</name>
+			<text>Partner with Morbo, Anchor Alien (When this creature enters, target player may put Morbo into their hand from their library, then shuffle.)
+Vigilance
+Whenever a creature dies, you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/90.jpg" num="19">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elzar, Celebrity Chef</name>
+			<text>Double strike
+Whenever Elzar, Celebrity Chef deals damage to a player, create a Food token.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/91.jpg" num="12">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Citizen Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chief Singing Wind</name>
+			<text>When Chief Singing Wind enters, create two 1/1 green Insect creature tokens.
+Creature tokens you control have flying.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/92.jpg" num="7">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Officer Smitty</name>
+			<text>Partner with Officer URL (When this creature enters, target player may put Officer URL into their hand from their library, then shuffle.)
+Whenever Officer Smitty attacks, tap up to one target creature.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/93.jpg" num="23">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Detective</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tinny Tim</name>
+			<text>Vigilance
+Whenever Tinny Tim enters or deals combat damage to a player, each player may draw a card. For each player who draws a card this way, you gain 3 life.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/94.jpg" num="30">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mrs. Fry, Distant But Loving</name>
+			<text>Whenever a creature you control deals lethal damage to another creature, put a +1/+1 counter on Mrs. Fry. If this is the third time this ability has resolved this turn, draw a card.
+When Mrs. Fry leaves the battlefield, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/95.jpg" num="22">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yancy Fry, Unlucky Brother</name>
+			<text>Vigilance
+When Yancy Fry enters, exile up to one target permanent an opponent controls with mana value 3 or greater until Yancy Fry leaves the battlefield.
+Suspend 3—{W} (Rather than cast this card from your hand, you may pay {W} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/96.jpg" num="32">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bender&apos;s Toolbox Torso</name>
+			<text>Search your library for a noncreature, nonland permanent card, reveal it, and put it into your hand. Then shuffle your library.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/97.jpg" num="4">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Electro-Tank Deployment</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+Electro-Tank Deployment deals damage to target attacking or blocking creature equal to the number of times it was kicked plus 3.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/98.jpg" num="11">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Delayed Teleportation Beam</name>
+			<text>Exile target creature with three time counters on it. If it doesn&apos;t have suspend, it gains suspend. (At the beginning of its owner&apos;s upkeep, they remove a time counter. When the last is removed, they may play it without paying its mana cost. If it&apos;s a creature, it has haste.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/99.jpg" num="8">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Walt, the Genius Son</name>
+			<text>Partner with Larry, the Second Son
+Partner with Igner, the Dumb Son (When this creature enters, target player may put Igner into their hand from their library, then shuffle.)
+Prowess
+When Walt enters or deals combat damage to a player, draw a card.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/100.jpg" num="62">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. Cahill</name>
+			<text>Dr. Cahill enters with a time counter on it.
+Whenever one or more creatures you control deal combat damage to a player, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)
+Remove two time counters from Dr. Cahill: Surveil 1, then draw a card.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/101.jpg" num="40">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Doctor</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Professor Katz</name>
+			<text>Defender
+When Professor Katz enters, create a 1/1 white Cat creature token.
+Tap an untapped Cat you control: Professor Katz can attack as though it didn&apos;t have defender this turn.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/102.jpg" num="56">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ethan Bubblegum Tate</name>
+			<text>Ethan &quot;Bubblegum&quot; Tate enters with a time counter on it.
+Ethan &quot;Bubblegum&quot; Tate&apos;s power is equal to the number of time counters on it.
+{2}{U}: Time travel. Activate only once each turn and only as a sorcery. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/103.jpg" num="42">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Performer Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Big Brain</name>
+			<text>You may look at the top card of your library any time.
+You may cast Alien spells, Villain spells and nonpermanent spells from the top of your library.
+Whenever you attack, Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/104.jpg" num="34">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Officer URL</name>
+			<text>Partner with Officer Smitty (When this creature enters, target player may put Officer Smitty into their hand from their library, then shuffle.)
+Whenever Officer URL attacks, put a stun counter on up to one target creature.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/105.jpg" num="54">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Detective</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Raoul Inglis</name>
+			<text>Prowess
+Whenever you draw a card, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/106.jpg" num="57">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Evil? Twin</name>
+			<text>Create a token that&apos;s a copy of target creature you control, except the token is an artifact in addition to its other types and it isn&apos;t legendary.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/107.jpg" num="43">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Blorgulax</name>
+			<text>Whenever this creature attacks, you may have it become a copy of another target creature, except it has this ability.
+Suspend 4—{U} (Rather than cast this card from your hand, you may pay {U} and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/108.jpg" num="35">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Shapeshifter</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Consult the Soulmate App</name>
+			<text>Choose one —
+• Search your library for a creature card with partner, reveal it, and put it into your hand. Then shuffle.
+• Return two target legendary creatures to their owner&apos;s hand.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/109.jpg" num="37">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Larry, the Second Son</name>
+			<text>Partner with Walt, the Genius Son
+Partner with Igner, the Dumb Son (When this creature enters, target player may put Igner into their hand from their library, then shuffle.)
+Deathtouch
+Whenever Larry enters or deals combat damage to a player, each opponent loses 2 life.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/110.jpg" num="74">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leo Wong</name>
+			<text>Partner with Inez Wong (When this creature enters, target player may put Inez Wong into their hand from their library, then shuffle.)
+Whenever Leo Wong attacks, you may sacrifice a land. If you do, create two tapped Treasure tokens.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/111.jpg" num="75">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inez Wong</name>
+			<text>Partner with Leo Wong (When this creature enters, target player may put Leo Wong into their hand from their library, then shuffle.)
+Whenever you sacrifice a permanent, put a +1/+1 counter on target creature. This ability triggers only twice each turn.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/112.jpg" num="73">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Abner Doubledeal</name>
+			<text>Menace
+Whenever you cast a spell, you may pay {1}. If you do, create a Treasure token.
+Whenever you sacrifice a permanent, each opponent loses 1 life and you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/113.jpg" num="63">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Robot Santa</name>
+			<text>During your turn, Robot Santa has flying.
+Whenever Robot Santa deals combat damage to a player, choose two at random—
+• Create a 1/1 white Toy artifact creature.
+• Create a Treasure token.
+• Create a Weapon token. (It&apos;s an artifact with equip {2} and &quot;Equipped creature gets +1/+1.&quot;)
+• Create a Mutagen token.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/114.jpg" num="88">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Randy Munchnik</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+When Randy Munchnik enters, target creature gets -1/-1 until end of turn for each time Randy Munchnik was kicked.
+Whenever a creature dies, surveil 1. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/115.jpg" num="82">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Project Satan, Were-Car</name>
+			<text>Living metal (As long as it&apos;s your turn, this Vehicle is also a creature.)
+Whenever Project Satan enters or a creature dealt damage by Project Satan this turn dies, surveil 2.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/116.jpg" num="81">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Restore the Backup from Hell</name>
+			<text>As an additional cost to cast this spell, you may discard a card.
+Choose one, if you discarded a card, do both instead —
+• Put target creature card from your graveyard onto the battlefield under your control.
+• Put target artifact card from your graveyard onto the battlefield under your control.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/117.jpg" num="84">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sudden Evil Turn</name>
+			<text>Enchant creature
+Enchanted creature is a Villain in addition to its other types and has menace.
+When enchanted creature dies, return it to the battlefield tapped under its owner&apos;s control.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/118.jpg" num="90">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cash for Bones!</name>
+			<text>Exile two target cards that share a card type from a graveyard. If two creatures were exiled this way, create a Treasure token. If two lands and/or artifacts are exiled this way, investigate. If no other token is created this way, create a Mutagen token.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/119.jpg" num="68">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Igner, the Dumb Son</name>
+			<text>Partner with Walt, the Genius Son
+Partner with Larry, the Second Son (When this creature enters, target player may put Larry into their hand from their library, then shuffle.)
+Menace
+When Igner enters or deals combat damage to a player, it deals 3 damage to up to one target creature.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/120.jpg" num="102">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Slurms MacKenzie</name>
+			<text>First strike
+Whenever Slurms MacKenzie enters or attacks, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/121.jpg" num="116">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Worm Alien</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Turanga Morris</name>
+			<text>Partner with Turanga Munda (When this creature enters, target player may put Turanga Munda into their hand from their library, then shuffle.)
+Menace
+Whenever Turanga Morris enters or deals combat damage to a player, create two Mutagen tokens. (They&apos;re artifacts with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/122.jpg" num="118">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Morbo, Anchor Alien</name>
+			<text>Partner with Linda van Schoonhoven (When this creature enters, target player may put Linda van Schoonhoven into their hand from their library, then shuffle.)
+Whenever a creature dies, Morbo, Anchor Alien deals 1 damage to target opponent.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/123.jpg" num="106">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Clamps</name>
+			<text>Whenever Clamps enters or attacks, it deals 1 damage to target creature.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/124.jpg" num="97">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Borax Kid</name>
+			<text>First strike
+Whenever The Borax Kid enters or becomes tapped, it deals 1 damage to any target.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/125.jpg" num="95">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Silicon Red</name>
+			<text>Menace
+Whenever Silicon Red enters or dies, create a Music token. (It&apos;s a colorless enchantment token with &quot;{1}, Sacrifice this enchantment: Target creature you control gets +2/+2 until end of turn. Activate only as a sorcery.&quot;)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/126.jpg" num="115">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>300 Big Boys</name>
+			<text>This artifact enters tapped with three time counters on it.
+{T}, Sacrifice this artifact: For each time counter on this artifact, add one mana of any color.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/127.jpg" num="93">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Peristent Ignition</name>
+			<text>Peristent Ignition deals 3 damage to target creature.
+Whenever you cast a spell from anywhere other than your hand, you may cast Peristent Ignition from your graveyard. (You still pay its costs.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/128.jpg" num="112">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rock Alien</name>
+			<text>Whenever this creature enters or attacks, switch target creature&apos;s power and toughness until end of turn.
+Suspend 3—{R} (Rather than cast this card from your hand, you may pay {R} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/129.jpg" num="114">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Elemental Alien</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Turanga Munda</name>
+			<text>Partner with Turanga Morris (When this creature enters, target player may put Turanga Morris into their hand from their library, then shuffle.)
+Whenever a counter is put on a creature you control, surveil 2.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/130.jpg" num="151">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hattie McDoogal</name>
+			<text>Whenever Hattie McDoogal enters or attacks, create a 1/1 white Cat creature token.
+Whenever a Cat creature you control deals damage to a player, put a +1/+1 counter on it.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/131.jpg" num="136">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Joey Mousepad</name>
+			<text>Trample
+Whenever Joey Mousepad deals combat damage to a player, Joey Mousepad fights up to one target creature you don&apos;t control.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/132.jpg" num="138">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seymour Asses</name>
+			<text>Vigilance
+When Seymour Asses enters or leaves the battlefield, put a +1/+1 counter on another target creature.
+When Seymour Asses dies, if it&apos;s a creature, return it to the battlefield. It&apos;s an artifact. (It&apos;s no longer a creature.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/133.jpg" num="149">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Arachneon</name>
+			<text>Reach, vigilance
+Whenever Arachneon enters or deals combat damage to a player, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
+Whenever a creature blocked by Arachneon this turn dies, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/134.jpg" num="125">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Spider Mutant</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Barbados Slim</name>
+			<text>As long as Barbados Slim is in your library, it has all names of creature cards in addition to its name.
+Each other creature you control enters with an additional +1/+1 counter on it.
+Whenever another legendary creature you control enters, put a +1/+1 counter on Barbados Slim.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/135.jpg" num="126">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crushinator</name>
+			<text>Trample
+Crushinator enters with four +1/+1 counters on it.
+When Crushinator dies, distribute its counters among creatures you control.
+Suspend 4—{G} (Rather than cast this card from your hand, you may pay {G} and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/136.jpg" num="131">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Beneficially Parasitic Worms</name>
+			<text>When this creature enters, put a +1/+1 counter on up to one other target creature.
+When this creature dies, exile it with three time counters on it.
+Suspend 2—{G} (Rather than cast this card from your hand, you may pay {G} and exile it with two time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/137.jpg" num="127">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Alien Worm</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vine Crush</name>
+			<text>Multikicker {1}{G} (You may pay an additional {1}{G} any number of times as you cast this spell.)
+Choose one, then choose one for each time this spell was kicked. You may choose the same mode more than once. —
+• Destroy target artifact.
+• Destroy target enchantment.
+• Destroy target creature with flying.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/138.jpg" num="152">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Commune with Old Folks</name>
+			<text>Multikicker {1}{G} (You may pay an additional {1}{G} any number of times as you cast this spell.)
+Look at the top four cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library in a random order. Then repeat this process for each time this spell was kicked.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/139.jpg" num="130">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Scooty-Puff Sr</name>
+			<text>Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+[level 2+] Flying
+Whenever Scooty-Puff Sr deals combat damage to a player, destroy target creature. [5/5]</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/140.jpg" num="185">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Die of Power</name>
+			<text>{T}, Sacrifice The Die of Power: Add one mana of any color.
+{5}, {T}: Roll a d12.
+[b]1-4 [/b]| Target creature you control gets +3/+3 until end of turn.
+[b]5-8 [/b]| Exile target creature.
+[b]9-12 [/b]| Create a token copy of target creature.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/141.jpg" num="180">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Digital Finger Blaster</name>
+			<text>When this Equipment enters, attach it to target creature you control.
+Equipped creature gets +2/+0 and has first strike as long as it&apos;s attacking.
+Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/142.jpg" num="181">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Eternium</name>
+			<text>Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
+{T}: Add {C}.
+[level 3+] {T}: Add one mana of any color.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/143.jpg" num="191">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Land — Planet</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Hermes, Grade 36 Bureaucrat</name>
+			<text>Defender, vigilance, lifelink
+When Hermes enters or attacks, put a stun counter on target creature.
+Tap another untapped creature you control: Hermes can attack as though it didn&apos;t have defender this turn.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/144.jpg" num="168">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bender the Infinite</name>
+			<text>Bender the Infinite can&apos;t block.
+Whenever Bender deals combat damage to a player, create two 1/1 black Robot Minion artifact creature tokens.
+{1}, Sacrifice an artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/145.jpg" num="157">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Billionaire Bot</name>
+			<text>When Billionaire Bot enters, create three tapped Treasure tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)
+Whenever you sacrifice a permanent, put a +1/+1 counter on Billionaire Bot.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/146.jpg" num="158">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/R</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fry, Man Out of Time</name>
+			<text>Reach
+Fry enters with X +1/+1 counters on it.
+When Fry enters, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/147.jpg" num="165">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>XR/G</manacost>
+				<cmc>1</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Grand Midwife</name>
+			<text>When The Grand Midwife enters, create three 1/1 colorless Alien creature tokens.
+Creature tokens you control have lifelink and vigilance.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/148.jpg" num="166">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3G/WG/W</manacost>
+				<cmc>5</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fishy Joe</name>
+			<text>Lifelink
+When Fishy Joe enters and whenever you sacrifice a non-Food token, create a Food token.
+Whenever Fishy Joe attacks, you may have target opponent gain control of target Food you control. If you do, create a Treasure token.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/149.jpg" num="164">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Prof. Farnsworth, Inventor</name>
+			<text>Prowess
+Whenever an artifact, Artificer, or Scientist enters under your control, put a time counter on Prof. Farnsworth, Inventor.
+Remove two time counters from Prof. Farnsworth, Inventor: Draw a card. Activate only as a sorcery.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/150.jpg" num="173">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vyolet</name>
+			<text>Deathtouch
+Whenever a creature dies, create a Mutagen token. This ability triggers only once each turn. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
+{1}, Exile a creature card from your graveyard: Create a Mutagen token.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/151.jpg" num="176">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leela, Blernsball Beaner</name>
+			<text>First strike
+Whenever Leela attacks, it deals 1 damage to target creature you don&apos;t control.
+Whenever a creature an opponent controls dies, creatures you control get +1/+0 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/152.jpg" num="169">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. Banjo</name>
+			<text>Reach
+Whenever you time travel, put a +1/+1 counter on each creature you control.
+Whenever a creature dealt damage by Dr. Banjo this turn dies, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="uncommon" picurl="https://crushcastles23.github.io/sets/FTR-files/img/153.jpg" num="161">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Ape Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dwight Conrad</name>
+			<text>Whenever you gain life, put a +1/+1 counter on Dwight Conrad. This ability triggers only once each turn.
+Whenever you put one or more counters on a card or permanent, you gain that much life. This ability triggers only once each turn.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/154.jpg" num="10">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Glab, DOOP President</name>
+			<text>Vigilance
+At the beginning of your upkeep, each player may put two +1/+1 counters on a creature they control. If a player does, creatures that player controls can&apos;t attack you or planeswalkers you control until your next turn.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/155.jpg" num="16">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reverend Lionel Preacherbot</name>
+			<text>Lifelink
+Whenever another creature you control enters, you gain 1 life. If it&apos;s the second time this ability resolved this turn, put a +1/+1 counter on this creature. If it&apos;s the third time, draw a card.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/156.jpg" num="26">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>0/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pazuzu</name>
+			<text>Flying
+As long as it&apos;s not your turn, Pazuzu is an artifact. (It&apos;s not a creature.)
+Whenever Pazuzu deals combat damage to a player, you may play a card you own from outside the game this turn.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/157.jpg" num="24">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Gargoyle</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Doomsday Device</name>
+			<text>This artifact enters with two time counters on it.
+At the beginning of your upkeep, remove a time counter from this artifact.
+When this artifact has no time counters on it, destroy all nonland permanents.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/158.jpg" num="9">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Action Delivery Force Assemble!</name>
+			<text>Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)
+Search your library for up to X legendary creature cards, where X is one plus the number of times this spell was kicked. Reveal those cards, put them into your hand, then shuffle.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/159.jpg" num="3">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Amy Wong</name>
+			<text>Partner with Kif Kroker (When this creature enters, target player may put Kif Kroker into their hand from their library, then shuffle.)
+When Amy Wong enters, create two tapped Treasure tokens.
+Amy Wong&apos;s power is equal to the number of artifacts you control.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/160.jpg" num="33">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>*/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dr. John Zoidberg</name>
+			<text>Dr. John Zoidberg can&apos;t be blocked.
+Whenever a player casts a noncreature spell, put a +1/+1 counter on Dr. John Zoidberg. If this is the second time this ability has resolved this turn, draw a card.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/161.jpg" num="41">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Lobster Doctor</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cubert Farnsworth</name>
+			<text>Flash
+When Cubert Farnsworth enters, you may counter target activated or triggered ability.
+Whenever another legendary creature you control dies, you may return Cubert Farnsworth to your hand.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/162.jpg" num="38">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Hypnotoad</name>
+			<text>Flash
+When The Hypnotoad enters, gain control of target creature you for as long as you control The Hypnotoad.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/163.jpg" num="47">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Frog</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Not Sure If...</name>
+			<text>Multikicker {1}
+When you cast this spell, copy it for each time it was kicked. You may choose new targets for the copies.
+Target nonland permanent phases out. If it&apos;s a token, exile it instead. (Treat it and anything attached to it as though they don&apos;t exist until its controller&apos;s next turn.)</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/164.jpg" num="53">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Shut Up and Take My Money!</name>
+			<text>Gain control of target spell. That spell&apos;s owner creates three tapped Treasure tokens.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/165.jpg" num="59">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Richard Nixon, Earth President</name>
+			<text>Deathtouch, skulk (This creature can&apos;t be blocked by creatures with greater power.)
+When Richard Nixon dies, each opponent faces a villainous choice — You return Richard Nixon to the battlefield tapped, or that player loses life equal to his power.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/166.jpg" num="85">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mom, Corporate Overlord</name>
+			<text>Menace
+When Mom, Corporate Overlord enters, create three 1/1 black Minion creature tokens.
+Sacrifice a creature: Create a Treasure token. Activate only once each turn.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/167.jpg" num="76">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Donbot, Legitimate Businessbot</name>
+			<text>Menace
+Whenever another nontoken creature you control dies, create a 1/1 black Robot Minion artifact creature token.
+{4}{B}, Sacrifice a creature: Create a tapped Treasure token. Each opponent loses 2 life and you gain 2 life.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/168.jpg" num="69">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Robot Devil</name>
+			<text>Menace
+Whenever The Robot Devil deals combat damage to a player, you may discard a card. If you do, search your library for a card with the same mana value as the discarded card, reveal it, and put it into your hand. Then shuffle your library.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/169.jpg" num="87">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Devil</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Placeholder Black Rare 1</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+All creatures get -1/-1 until end of turn. Then get -1/-1 until end of turn for each time this spell was kicked.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/170.jpg" num="79">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>BB</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Placeholder Black Rare 2</name>
+			<text>Search your library for a card, put that card into your hand, then shuffle.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/171.jpg" num="80">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Zapp Brannigan</name>
+			<text>Last strike (This creature deals combat damage after creatures without last strike.)
+Whenever a creature you control dies, Zapp Brannigan gets +1/+1 until end of turn.
+Zapp Brannigan attacks each combat if able.
+Zapp Brannigan has indestructible as long as it&apos;s attacking.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/172.jpg" num="122">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Officer</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>LaBarbara Conrad</name>
+			<text>Partner with Hermes Conrad (When this creature enters, target player may put Hermes Conrad into their hand from their library, then shuffle.)</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/173.jpg" num="103">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lrrr, Omicronian Invader</name>
+			<text>Menace
+When you suspend Lrrr and when Lrrr enters, it deals 2 damage to up to one target creature.
+Suspend 4—{R} (Rather than cast this card from your hand, you may pay {R} and exile it with four time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/174.jpg" num="104">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Soldier Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yancy Fry, Sr.</name>
+			<text>When Yancy Fry, Sr. enters, create two 1/1 white Human creature tokens.
+{1}{R}, Sacrifice another creature: Yancy Fry, Sr. deals damage to any nonplayer target equal to the sacrificed creature&apos;s power. Activate only during your turn.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/175.jpg" num="121">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wheel of Robots</name>
+			<text>{2}, {T}, Sacrifice another artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact&apos;s mana value, put that card onto the battlefield, then shuffle. Activate only as a sorcery.
+Suspend 3—{R} (Rather than cast this card from your hand, you may pay {R} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost.)</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/176.jpg" num="119">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Going All In</name>
+			<text>Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)
+Search your library for a number of cards equal to one plus the number of times this spell was kicked, put those cards into your hand, discard that many cards at random, then shuffle.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/177.jpg" num="100">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Kif Kroker</name>
+			<text>Partner with Amy Wong
+Whenever Kif Kroker enters or attacks, create a Food token and a Mutagen token. (A Mutagen token is an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
+Whenever you sacrifice a permanent, put a +1/+1 counter on target creature.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/178.jpg" num="139">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Officer</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scruffy the Janitor</name>
+			<text>Vigilance
+Whenever a creature you control dies, create a Mutagen token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
+When Scruffy the Janitor dies, you gain life equal to the amount of life you lost this turn.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/179.jpg" num="148">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Horrible Gelatinous Blob</name>
+			<text>Whenever a creature dealt damage by Horrible Gelatinous Blob this turn dies, create a token copy of that creature, except it isn&apos;t legendary.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/180.jpg" num="137">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lars Filmore</name>
+			<text>Lars Filmore enters with 4 time counters on it.
+Whenever Lars Filmore attacks, remove a time counter from it at end of combat.
+Doomed Time Duplicate — If Lars Filmore has no time counters on it, sacrifice it.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/181.jpg" num="140">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1GG</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Abuela Rodriguez</name>
+			<text>Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+When Abuela Rodriguez enters, create a number of Food tokens equal to the number of times she was kicked.
+Whenever an artifact you control dies, put a +1/+1 counter on Abuela Rodriguez.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/182.jpg" num="123">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Placeholder Green Rare</name>
+			<text>Choose one or both —
+• Target creature you control deals damage equal to its power to target creature an opponent controls.
+• Destroy target artifact or enchantment.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/183.jpg" num="143">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Mom&apos;s Friendly Robot Factory</name>
+			<text>{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast Robot spells or activate the abilities of Robots you control.
+{6}, {T}, Sacrifice this land: Create three 1/1 black Robot Minion artifact creature tokens.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/184.jpg" num="193">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Placeholder Artifact Rare</name>
+			<text>Placeholder Artifact Rare enters tapped.
+{T}, Exile this artifact: Add three mana of any one color.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/185.jpg" num="184">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Forwards Time Machine</name>
+			<text>{2}, {T}: Tap target creature and put a stun counter on it.
+{8}, {T}, Sacrifice The Forwards Time Machine: Take an extra turn after this one.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/186.jpg" num="182">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Destructor</name>
+			<text>Trample
+When Destructor enters, destroy target permanent.
+Destructor attacks each combat if able.</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/187.jpg" num="179">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>7</manacost>
+				<cmc>7</cmc>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Nimbus</name>
+			<text>Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It&apos;s an artifact creature at 8+.)
+Whenever you attack, create a 1/1 red Officer creature token that&apos;s tapped and attacking.
+[level 8+] Flying
+Whenever The Nimbus attacks, draw two cards, then discard a card. [8/8]</text>
+			<set rarity="rare" picurl="https://crushcastles23.github.io/sets/FTR-files/img/188.jpg" num="187">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hermes Conrad</name>
+			<text>Partner with LaBarbara Conrad
+Whenever an opponent searches their library, draw a card.
+Whenever an opponent attacks, you gain life equal to the number of attacking creatures.
+Whenever an opponent creates a token, you may create a Treasure token.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/189.jpg" num="18">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bender Bending Rodriguez</name>
+			<text>Skulk (This creature can&apos;t be blocked by creatures with greater power.)
+Whenever Bender Bending Rodriguez deals combat damage to a player, you may gain control of up to one target artifact that player controls. If you don&apos;t, create a Treasure token.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/190.jpg" num="64">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Robot Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Professor Hubert Farnsworth</name>
+			<text>Professor Hubert Farnsworth enters with a time counter on it.
+Whenever another artifact, Artificer, or Scientist you control enters, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)
+When Professor Hubert Farnsworth leaves the battlefield, draw a card for each time counter on him.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/191.jpg" num="55">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Turanga Leela</name>
+			<text>First strike
+Turanga Leela crews Vehicles and stations Spacecraft as though her power was doubled.
+Whenever Turanga Leela becomes tapped, if she&apos;s not attacking, she deals damage equal to her power to any target. This ability triggers only once each turn.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/192.jpg" num="117">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mutant Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Philip J Fry</name>
+			<text>Philip J Fry&apos;s power is equal to the number of time counters on it.
+Philip J Fry enters with a time counter on it.
+At the beginning of your upkeep, time travel. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/193.jpg" num="142">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>*/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bessie, Planet Express Ship</name>
+			<text>Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+[level 5+] Flying
+Whenever Bessie attacks, reveal cards from the top of your library until you reveal a land card. Put that card onto the battlefield and the rest on the bottom of your library in a random order. [4/4]</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/194.jpg" num="177">FTR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Lord Nibbler</name>
+			<text>First strike, vigilance, ward {2}
+Whenever Lord Nibbler enters or attacks, reveal cards from the top of your library until you reveal an Alien creature. Put that card onto the battlefield and the rest on the bottom of your library in a random order.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/195.jpg" num="154">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien</type>
+				<maintype>Creature</maintype>
+				<manacost>1GWU</manacost>
+				<cmc>4</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Momon</name>
+			<text>Menace, deathtouch
+Villain creatures you control have menace.
+Minion creatures you control have deathtouch.
+As long as you control seven or more Villain and/or Minion creatures, Momon has base power and toughness 7/7 and is a Dragon in addition to its other types.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/196.jpg" num="155">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>BGU</manacost>
+				<cmc>3</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Last Encyclopod</name>
+			<text>Flying
+Suspend 5—{4} (Rather than cast this card from your hand, you may pay {4} and exile it with five time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)
+Whenever another creature dies, exile it with a number of time counters on it equal to its mana value. It gains suspend.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/197.jpg" num="153">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien</type>
+				<maintype>Creature</maintype>
+				<manacost>WUBRG</manacost>
+				<cmc>5</cmc>
+				<colors>WUBRG</colors>
+				<coloridentity>WUBRG</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yivo</name>
+			<text>Protection from artifact creatures
+{3}{R}: Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.
+{1}{G}: Put a +1/+1 counter on target creature.
+{2}{W}: Another target creature gains lifelink until end of turn.</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/198.jpg" num="156">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Alien</type>
+				<maintype>Creature</maintype>
+				<manacost>1RGW</manacost>
+				<cmc>4</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The White Hole</name>
+			<text>At the beginning of each player&apos;s upkeep, that player puts a time counter on each creature they control.
+Creatures get -1/-1 for each time counter on them.
+{1}, Sacrifice a creature: Time travel. Any player may activate this ability during their turn. (For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.)</text>
+			<set rarity="mythic" picurl="https://crushcastles23.github.io/sets/FTR-files/img/199.jpg" num="2">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>7</manacost>
+				<cmc>7</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/200.jpg" num="202">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/201.jpg" num="203">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/202.jpg" num="204">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/203.jpg" num="205">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/204.jpg" num="206">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Wastes</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/205.jpg" num="201">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Treasure FTR</name>
+			<text>{T}, Sacrifice this token: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/206.jpg" num="16">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Treasure</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Alien FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/207.jpg" num="1">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Alien</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Food FTR</name>
+			<text>{2}, {T}, Sacrifice this token: You gain 3 life.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/208.jpg" num="14">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Food</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Mutagen FTR</name>
+			<text>{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/209.jpg" num="15">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Mutagen</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Robot Minion 3-1 FTR</name>
+			<text>Menace</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/210.jpg" num="7">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Robot Minion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Cat FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/211.jpg" num="4">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Cat</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Robot Minion 1-1 FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/212.jpg" num="10">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Robot Minion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Alien Minion FTR</name>
+			<text>Menace</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/213.jpg" num="8">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Alien Minion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Toy FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/214.jpg" num="6">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Toy</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Weapon FTR</name>
+			<text>Equipped creature gets +1/+1.
+Equip {2}</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/215.jpg" num="17">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Human FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/216.jpg" num="5">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Clue FTR</name>
+			<text>{2}, Sacrifice this artifact: Draw a card.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/217.jpg" num="13">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Clue</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Minion FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/218.jpg" num="9">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Minion</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Insect FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/219.jpg" num="12">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Music FTR</name>
+			<text>{1}, Sacrifice this enchantment: Target creature you control gets +2/+2 until end of turn. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/220.jpg" num="2">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Enchantment — Music</type>
+				<maintype>Enchantment</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Officer FTR</name>
+			<text></text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/221.jpg" num="11">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Officer</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Universes Beyond: Futurama Archetypes FTR</name>
+			<text>{W}{U} - PILLOWFORT — Play slower and keep your life from ticking down.
+{U}{B} - CONTROL — Prevent your opponent from playing while attacking with an army of small threats.
+{B}{R} - SACRIFICE TOKENS — Play fast in the early game and sacrifice tokens in the late game for value.
+{R}{G} - RAMP — Play big creatures and big spells.
+{G}{W} - GO WIDE — Create Aliens, Minions, and more to overwhelm your opponent.
+{W}{B} - LIFE GAIN — Eat food and use your life as a resource to outvalue your opponent.
+{U}{R} - TIME COUNTERS — Plan long-term with suspend, then speed up the timetable with time travel.
+{B}{G} - GRAVEYARD — Let your creatures give you some added value in your graveyard.
+{R}{W} - AGGRO — Go faster than Robot Claus on Xmas Eve and beat your opponent into submission.
+{G}{U} - +1/+1 COUNTERS — Drink Slurm and use Mutagens to pump your creatures up.</text>
+			<set rarity="common" picurl="https://crushcastles23.github.io/sets/FTR-files/img/222.jpg" num="3">FTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

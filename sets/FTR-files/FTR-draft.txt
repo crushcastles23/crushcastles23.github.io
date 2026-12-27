@@ -1,0 +1,2930 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Blecch and Blazucchi",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Insect Alien Citizen",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/0.jpg"
+			}
+		},
+		{
+			"name": "Harold Zoid",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Lobster Performer",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/1.jpg"
+			}
+		},
+		{
+			"name": "Flexo",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Artifact Creature — Robot",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/2.jpg"
+			}
+		},
+		{
+			"name": "Petunia",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/3.jpg"
+			}
+		},
+		{
+			"name": "Buggalo Herd",
+			"rarity": "common",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Insect",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/4.jpg"
+			}
+		},
+		{
+			"name": "Lovey Bear Factory",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Artifact",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Robot Santa's Elves",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Alien Elf",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Sunset Squad Hearse",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact — Spacecraft",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Encase in Diamondium",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "Spheroid Aliens",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Alien",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Ghost in the Machine",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Sorcery",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Lucy Liu-Bot",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Robot Performer",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Tornado in a Jar",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/12.jpg"
+			}
+		},
+		{
+			"name": "Josh Gedgie",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/13.jpg"
+			}
+		},
+		{
+			"name": "Trisolian Royal Guard",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Creature — Alien Ooze Soldier",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/14.jpg"
+			}
+		},
+		{
+			"name": "Matcluck, Hyper-Chicken",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Alien Bird Advisor",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/15.jpg"
+			}
+		},
+		{
+			"name": "Dr Perception",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Artifact Creature — Robot Doctor",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/16.jpg"
+			}
+		},
+		{
+			"name": "Umbriel, Atlanta Belle",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Mefolk Citizen",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/17.jpg"
+			}
+		},
+		{
+			"name": "Infosquito",
+			"rarity": "common",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Creature — Insect",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/18.jpg"
+			}
+		},
+		{
+			"name": "The Nasty in the Pasty",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Sorcery",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/19.jpg"
+			}
+		},
+		{
+			"name": "Expression of Disgust",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/20.jpg"
+			}
+		},
+		{
+			"name": "Robotic Body Replacement",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/21.jpg"
+			}
+		},
+		{
+			"name": "Nectar Pump Up",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/22.jpg"
+			}
+		},
+		{
+			"name": "Cheap Robot Disguise",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/23.jpg"
+			}
+		},
+		{
+			"name": "Freeze in a Tube",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/24.jpg"
+			}
+		},
+		{
+			"name": "Hoverfish",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Creature — Robot Minion",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/25.jpg"
+			}
+		},
+		{
+			"name": "Boxy Robot",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Artifact Creature — Robot Performer",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/26.jpg"
+			}
+		},
+		{
+			"name": "Bone Vampire Hatchling",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Alien Horror",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/27.jpg"
+			}
+		},
+		{
+			"name": "Swamp Hag",
+			"rarity": "common",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Human",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/28.jpg"
+			}
+		},
+		{
+			"name": "Grunka Lunkas",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Alien Bard Minion",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/29.jpg"
+			}
+		},
+		{
+			"name": "Space Bees",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Alien Insect",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/30.jpg"
+			}
+		},
+		{
+			"name": "That Guy",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/31.jpg"
+			}
+		},
+		{
+			"name": "Roberto",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Artifact Creature — Robot Villain",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/32.jpg"
+			}
+		},
+		{
+			"name": "Hedonismbot",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Artifact Creature — Robot",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/33.jpg"
+			}
+		},
+		{
+			"name": "Brain Slug Infection",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/34.jpg"
+			}
+		},
+		{
+			"name": "The Pain Monster",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Alien Horror",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/35.jpg"
+			}
+		},
+		{
+			"name": "The Reanimator",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Artifact",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/36.jpg"
+			}
+		},
+		{
+			"name": "Murder Spree",
+			"rarity": "common",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/37.jpg"
+			}
+		},
+		{
+			"name": "Hire a Temp",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/38.jpg"
+			}
+		},
+		{
+			"name": "Wild Children",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Human",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/39.jpg"
+			}
+		},
+		{
+			"name": "Nine, Madfellow",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/40.jpg"
+			}
+		},
+		{
+			"name": "Hutch Waterfall",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/41.jpg"
+			}
+		},
+		{
+			"name": "Free Waterfall, Sr.",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Human Scout",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/42.jpg"
+			}
+		},
+		{
+			"name": "Old Man Waterfall",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/43.jpg"
+			}
+		},
+		{
+			"name": "Aggresive Kill-bots",
+			"rarity": "common",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Artifact Creature — Robot Soldier Villain",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/44.jpg"
+			}
+		},
+		{
+			"name": "Neptunian Yeti",
+			"rarity": "common",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Creature — Alien Yeti",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/45.jpg"
+			}
+		},
+		{
+			"name": "Energy Being",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Alien Elemental",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/46.jpg"
+			}
+		},
+		{
+			"name": "Madhatterbot",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact Creature — Robot",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/47.jpg"
+			}
+		},
+		{
+			"name": "Robot Santa's Heavy Artillery",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/48.jpg"
+			}
+		},
+		{
+			"name": "Parasitical Pump Up",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/49.jpg"
+			}
+		},
+		{
+			"name": "Perfectly Mirrored Combat",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Instant",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/50.jpg"
+			}
+		},
+		{
+			"name": "Bumble",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Sorcery",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/51.jpg"
+			}
+		},
+		{
+			"name": "El Chupanibre",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Mutant Beast",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/52.jpg"
+			}
+		},
+		{
+			"name": "Free Waterfall, Jr.",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/53.jpg"
+			}
+		},
+		{
+			"name": "Frida Waterfall, Eco-Feminista",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/54.jpg"
+			}
+		},
+		{
+			"name": "Bliss and Groovestick Waterfall",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Human Druid",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/55.jpg"
+			}
+		},
+		{
+			"name": "Sal, Blue Collar Worker",
+			"rarity": "common",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/56.jpg"
+			}
+		},
+		{
+			"name": "Amazonians",
+			"rarity": "common",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Alien Giant",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/57.jpg"
+			}
+		},
+		{
+			"name": "Slurm Queen",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Alien Worm",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/58.jpg"
+			}
+		},
+		{
+			"name": "Refreshmentbot",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Artifact Creature — Robot Citizen",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/59.jpg"
+			}
+		},
+		{
+			"name": "Claw-Plach",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/60.jpg"
+			}
+		},
+		{
+			"name": "D-roids",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Artifact — Mutagen",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/61.jpg"
+			}
+		},
+		{
+			"name": "Robotic Upgrade",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/62.jpg"
+			}
+		},
+		{
+			"name": "Popplers",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Artifact — Food",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/63.jpg"
+			}
+		},
+		{
+			"name": "Leg Mutant's Kick",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/64.jpg"
+			}
+		},
+		{
+			"name": "Morgan Proctor, Grade 19",
+			"rarity": "common",
+			"mana_cost": "{3}{W/U}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/65.jpg"
+			}
+		},
+		{
+			"name": "Dr. Ogden Wernstrom",
+			"rarity": "common",
+			"mana_cost": "{3}{U/B}",
+			"type": "Legendary Creature — Human Scientist Villain",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/66.jpg"
+			}
+		},
+		{
+			"name": "Nudar, Grand Scammer",
+			"rarity": "common",
+			"mana_cost": "{3}{B/R}",
+			"type": "Legendary Creature — Alien Villain",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/67.jpg"
+			}
+		},
+		{
+			"name": "Digby, Nibblonian Chauffeur",
+			"rarity": "common",
+			"mana_cost": "{1}{R/G}",
+			"type": "Legendary Creature — Alien Scout",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/68.jpg"
+			}
+		},
+		{
+			"name": "Father Changstein El-Gamal",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Legendary Creature — Human Cleric",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/69.jpg"
+			}
+		},
+		{
+			"name": "Vogel, Orphanarium Warden",
+			"rarity": "common",
+			"mana_cost": "{2}{W/B}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/70.jpg"
+			}
+		},
+		{
+			"name": "Scoop Chang, Journeyman Journalist",
+			"rarity": "common",
+			"mana_cost": "{1}{U/R}",
+			"type": "Legendary Creature — Human Detective",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/71.jpg"
+			}
+		},
+		{
+			"name": "Mayor C. Randall Poopenmeyer",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/72.jpg"
+			}
+		},
+		{
+			"name": "Calculon, Soap Opera Actor",
+			"rarity": "common",
+			"mana_cost": "{2}{R/W}",
+			"type": "Legendary Creature — Robot Performer",
+			"collector_number": "159",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/73.jpg"
+			}
+		},
+		{
+			"name": "Guenter, Hyper-Intelligent",
+			"rarity": "common",
+			"mana_cost": "{2}{G/U}",
+			"type": "Legendary Creature — Monkey Scientist",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/74.jpg"
+			}
+		},
+		{
+			"name": "Central Bureaucracy",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "190",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/75.jpg"
+			}
+		},
+		{
+			"name": "Sewers of New New York",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "197",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/76.jpg"
+			}
+		},
+		{
+			"name": "Robot Hell",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "196",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/77.jpg"
+			}
+		},
+		{
+			"name": "Squatter's Corners, WV",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "198",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/78.jpg"
+			}
+		},
+		{
+			"name": "Cavern on the Green",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/79.jpg"
+			}
+		},
+		{
+			"name": "Cave of Hopelessness",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/80.jpg"
+			}
+		},
+		{
+			"name": "Planet Express Building",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "194",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/81.jpg"
+			}
+		},
+		{
+			"name": "Robot Graveyard",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "195",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/82.jpg"
+			}
+		},
+		{
+			"name": "Sun City",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "199",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/83.jpg"
+			}
+		},
+		{
+			"name": "Lo'ihi Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "192",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/84.jpg"
+			}
+		},
+		{
+			"name": "Da Vinci Spacecraft",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Spacecraft",
+			"collector_number": "178",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/85.jpg"
+			}
+		},
+		{
+			"name": "Nibblonian Attack Ships",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Spacecraft",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/86.jpg"
+			}
+		},
+		{
+			"name": "Statue of Remembrance",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "186",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/87.jpg"
+			}
+		},
+		{
+			"name": "Vibrant Cityscape",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "200",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/88.jpg"
+			}
+		},
+		{
+			"name": "The Neutral President",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Legendary Creature — Alien Advisor",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/89.jpg"
+			}
+		},
+		{
+			"name": "Linda van Schoonhoven",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Human Performer",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/90.jpg"
+			}
+		},
+		{
+			"name": "Elzar, Celebrity Chef",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Alien Citizen Performer",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/91.jpg"
+			}
+		},
+		{
+			"name": "Chief Singing Wind",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Alien Advisor",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/92.jpg"
+			}
+		},
+		{
+			"name": "Officer Smitty",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Human Detective",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/93.jpg"
+			}
+		},
+		{
+			"name": "Tinny Tim",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Artifact Creature — Robot Citizen",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/94.jpg"
+			}
+		},
+		{
+			"name": "Mrs. Fry, Distant But Loving",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/95.jpg"
+			}
+		},
+		{
+			"name": "Yancy Fry, Unlucky Brother",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/96.jpg"
+			}
+		},
+		{
+			"name": "Bender's Toolbox Torso",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Sorcery",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/97.jpg"
+			}
+		},
+		{
+			"name": "Electro-Tank Deployment",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/98.jpg"
+			}
+		},
+		{
+			"name": "Delayed Teleportation Beam",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/99.jpg"
+			}
+		},
+		{
+			"name": "Walt, the Genius Son",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Human Villain Minion",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/100.jpg"
+			}
+		},
+		{
+			"name": "Dr. Cahill",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Human Doctor",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/101.jpg"
+			}
+		},
+		{
+			"name": "Professor Katz",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/102.jpg"
+			}
+		},
+		{
+			"name": "Ethan Bubblegum Tate",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Alien Performer Scientist",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/103.jpg"
+			}
+		},
+		{
+			"name": "The Big Brain",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Legendary Creature — Alien Villain",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/104.jpg"
+			}
+		},
+		{
+			"name": "Officer URL",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Artifact Creature — Robot Detective",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/105.jpg"
+			}
+		},
+		{
+			"name": "Raoul Inglis",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Mutant Citizen",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/106.jpg"
+			}
+		},
+		{
+			"name": "Evil? Twin",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/107.jpg"
+			}
+		},
+		{
+			"name": "Blorgulax",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Alien Shapeshifter",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/108.jpg"
+			}
+		},
+		{
+			"name": "Consult the Soulmate App",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Sorcery",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/109.jpg"
+			}
+		},
+		{
+			"name": "Larry, the Second Son",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Creature — Human Villain Minion",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/110.jpg"
+			}
+		},
+		{
+			"name": "Leo Wong",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/111.jpg"
+			}
+		},
+		{
+			"name": "Inez Wong",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/112.jpg"
+			}
+		},
+		{
+			"name": "Abner Doubledeal",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Creature — Human Villain Performer",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/113.jpg"
+			}
+		},
+		{
+			"name": "Robot Santa",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Artifact Creature — Robot Villain",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/114.jpg"
+			}
+		},
+		{
+			"name": "Randy Munchnik",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/115.jpg"
+			}
+		},
+		{
+			"name": "Project Satan, Were-Car",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Artifact — Vehicle",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/116.jpg"
+			}
+		},
+		{
+			"name": "Restore the Backup from Hell",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}",
+			"type": "Sorcery",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/117.jpg"
+			}
+		},
+		{
+			"name": "Sudden Evil Turn",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/118.jpg"
+			}
+		},
+		{
+			"name": "Cash for Bones!",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/119.jpg"
+			}
+		},
+		{
+			"name": "Igner, the Dumb Son",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Human Villain Minion",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/120.jpg"
+			}
+		},
+		{
+			"name": "Slurms MacKenzie",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Worm Alien",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/121.jpg"
+			}
+		},
+		{
+			"name": "Turanga Morris",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Mutant Citizen",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/122.jpg"
+			}
+		},
+		{
+			"name": "Morbo, Anchor Alien",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Alien Performer",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/123.jpg"
+			}
+		},
+		{
+			"name": "Clamps",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Legendary Artifact Creature — Robot Minion",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/124.jpg"
+			}
+		},
+		{
+			"name": "The Borax Kid",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Alien Rogue",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/125.jpg"
+			}
+		},
+		{
+			"name": "Silicon Red",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Alien Bard",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/126.jpg"
+			}
+		},
+		{
+			"name": "300 Big Boys",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact — Treasure",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/127.jpg"
+			}
+		},
+		{
+			"name": "Peristent Ignition",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/128.jpg"
+			}
+		},
+		{
+			"name": "Rock Alien",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact Creature — Elemental Alien",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/129.jpg"
+			}
+		},
+		{
+			"name": "Turanga Munda",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Mutant Citizen",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/130.jpg"
+			}
+		},
+		{
+			"name": "Hattie McDoogal",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/131.jpg"
+			}
+		},
+		{
+			"name": "Joey Mousepad",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Legendary Artifact Creature — Robot Minion",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/132.jpg"
+			}
+		},
+		{
+			"name": "Seymour Asses",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Dog",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/133.jpg"
+			}
+		},
+		{
+			"name": "Arachneon",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Legendary Creature — Spider Mutant",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/134.jpg"
+			}
+		},
+		{
+			"name": "Barbados Slim",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/135.jpg"
+			}
+		},
+		{
+			"name": "Crushinator",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Legendary Artifact Creature — Robot Citizen",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/136.jpg"
+			}
+		},
+		{
+			"name": "Beneficially Parasitic Worms",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Alien Worm",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/137.jpg"
+			}
+		},
+		{
+			"name": "Vine Crush",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/138.jpg"
+			}
+		},
+		{
+			"name": "Commune with Old Folks",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/139.jpg"
+			}
+		},
+		{
+			"name": "Scooty-Puff Sr",
+			"rarity": "uncommon",
+			"mana_cost": "{4}",
+			"type": "Artifact — Spacecraft",
+			"collector_number": "185",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/140.jpg"
+			}
+		},
+		{
+			"name": "The Die of Power",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Legendary Artifact — Treasure",
+			"collector_number": "180",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/141.jpg"
+			}
+		},
+		{
+			"name": "Digital Finger Blaster",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "181",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/142.jpg"
+			}
+		},
+		{
+			"name": "Eternium",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Planet",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/143.jpg"
+			}
+		},
+		{
+			"name": "Hermes, Grade 36 Bureaucrat",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W/U}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/144.jpg"
+			}
+		},
+		{
+			"name": "Bender the Infinite",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/B}",
+			"type": "Legendary Artifact Creature — Robot Rogue",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/145.jpg"
+			}
+		},
+		{
+			"name": "Billionaire Bot",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B/R}",
+			"type": "Legendary Artifact Creature — Robot Villain",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/146.jpg"
+			}
+		},
+		{
+			"name": "Fry, Man Out of Time",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{R/G}",
+			"type": "Legendary Creature — Human Scout",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/147.jpg"
+			}
+		},
+		{
+			"name": "The Grand Midwife",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G/W}{G/W}",
+			"type": "Legendary Creature — Alien Advisor",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/148.jpg"
+			}
+		},
+		{
+			"name": "Fishy Joe",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W/B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/149.jpg"
+			}
+		},
+		{
+			"name": "Prof. Farnsworth, Inventor",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/R}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/150.jpg"
+			}
+		},
+		{
+			"name": "Vyolet",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B/G}",
+			"type": "Legendary Creature — Mutant Citizen",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/151.jpg"
+			}
+		},
+		{
+			"name": "Leela, Blernsball Beaner",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R/W}",
+			"type": "Legendary Creature — Mutant Pilot",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/152.jpg"
+			}
+		},
+		{
+			"name": "Dr. Banjo",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G/U}",
+			"type": "Legendary Creature — Ape Scientist",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/153.jpg"
+			}
+		},
+		{
+			"name": "Dwight Conrad",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/154.jpg"
+			}
+		},
+		{
+			"name": "Glab, DOOP President",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Alien Advisor",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/155.jpg"
+			}
+		},
+		{
+			"name": "Reverend Lionel Preacherbot",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Legendary Artifact Creature — Robot Cleric",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/156.jpg"
+			}
+		},
+		{
+			"name": "Pazuzu",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Gargoyle",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/157.jpg"
+			}
+		},
+		{
+			"name": "Doomsday Device",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Artifact",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/158.jpg"
+			}
+		},
+		{
+			"name": "Action Delivery Force Assemble!",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/159.jpg"
+			}
+		},
+		{
+			"name": "Amy Wong",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/160.jpg"
+			}
+		},
+		{
+			"name": "Dr. John Zoidberg",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Alien Lobster Doctor",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/161.jpg"
+			}
+		},
+		{
+			"name": "Cubert Farnsworth",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/162.jpg"
+			}
+		},
+		{
+			"name": "The Hypnotoad",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Creature — Alien Frog",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/163.jpg"
+			}
+		},
+		{
+			"name": "Not Sure If...",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/164.jpg"
+			}
+		},
+		{
+			"name": "Shut Up and Take My Money!",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/165.jpg"
+			}
+		},
+		{
+			"name": "Richard Nixon, Earth President",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Legendary Creature — Human Villain Advisor",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/166.jpg"
+			}
+		},
+		{
+			"name": "Mom, Corporate Overlord",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/167.jpg"
+			}
+		},
+		{
+			"name": "Donbot, Legitimate Businessbot",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Artifact Creature — Robot Villain",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/168.jpg"
+			}
+		},
+		{
+			"name": "The Robot Devil",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Artifact Creature — Robot Devil",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/169.jpg"
+			}
+		},
+		{
+			"name": "Placeholder Black Rare 1",
+			"rarity": "rare",
+			"mana_cost": "{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/170.jpg"
+			}
+		},
+		{
+			"name": "Placeholder Black Rare 2",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/171.jpg"
+			}
+		},
+		{
+			"name": "Zapp Brannigan",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human Officer",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/172.jpg"
+			}
+		},
+		{
+			"name": "LaBarbara Conrad",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/173.jpg"
+			}
+		},
+		{
+			"name": "Lrrr, Omicronian Invader",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Alien Soldier Noble",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/174.jpg"
+			}
+		},
+		{
+			"name": "Yancy Fry, Sr.",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Legendary Creature — Human Citizen Soldier",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/175.jpg"
+			}
+		},
+		{
+			"name": "Wheel of Robots",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/176.jpg"
+			}
+		},
+		{
+			"name": "Going All In",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/177.jpg"
+			}
+		},
+		{
+			"name": "Kif Kroker",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Alien Officer",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/178.jpg"
+			}
+		},
+		{
+			"name": "Scruffy the Janitor",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/179.jpg"
+			}
+		},
+		{
+			"name": "Horrible Gelatinous Blob",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Legendary Creature — Alien Ooze",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/180.jpg"
+			}
+		},
+		{
+			"name": "Lars Filmore",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Creature — Human Citizen",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/181.jpg"
+			}
+		},
+		{
+			"name": "Abuela Rodriguez",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Artifact Creature — Robot",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/182.jpg"
+			}
+		},
+		{
+			"name": "Placeholder Green Rare",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/183.jpg"
+			}
+		},
+		{
+			"name": "Mom's Friendly Robot Factory",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "193",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/184.jpg"
+			}
+		},
+		{
+			"name": "Placeholder Artifact Rare",
+			"rarity": "rare",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "184",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/185.jpg"
+			}
+		},
+		{
+			"name": "The Forwards Time Machine",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact",
+			"collector_number": "182",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/186.jpg"
+			}
+		},
+		{
+			"name": "Destructor",
+			"rarity": "rare",
+			"mana_cost": "{7}",
+			"type": "Legendary Artifact Creature — Robot",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/187.jpg"
+			}
+		},
+		{
+			"name": "The Nimbus",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact — Spacecraft",
+			"collector_number": "187",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/188.jpg"
+			}
+		},
+		{
+			"name": "Hermes Conrad",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/189.jpg"
+			}
+		},
+		{
+			"name": "Bender Bending Rodriguez",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Artifact Creature — Robot Rogue",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/190.jpg"
+			}
+		},
+		{
+			"name": "Professor Hubert Farnsworth",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Human Scientist",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/191.jpg"
+			}
+		},
+		{
+			"name": "Turanga Leela",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Mutant Pilot",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/192.jpg"
+			}
+		},
+		{
+			"name": "Philip J Fry",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Human Scout",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/193.jpg"
+			}
+		},
+		{
+			"name": "Bessie, Planet Express Ship",
+			"rarity": "mythic",
+			"mana_cost": "{4}",
+			"type": "Artifact — Spacecraft",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/194.jpg"
+			}
+		},
+		{
+			"name": "Lord Nibbler",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{W}{U}",
+			"type": "Legendary Creature — Alien",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/195.jpg"
+			}
+		},
+		{
+			"name": "Momon",
+			"rarity": "mythic",
+			"mana_cost": "{B}{G}{U}",
+			"type": "Legendary Creature — Human Villain",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/196.jpg"
+			}
+		},
+		{
+			"name": "The Last Encyclopod",
+			"rarity": "mythic",
+			"mana_cost": "{W}{U}{B}{R}{G}",
+			"type": "Legendary Creature — Alien",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/197.jpg"
+			}
+		},
+		{
+			"name": "Yivo",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{G}{W}",
+			"type": "Legendary Creature — Alien",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/198.jpg"
+			}
+		},
+		{
+			"name": "The White Hole",
+			"rarity": "mythic",
+			"mana_cost": "{7}",
+			"type": "Legendary Enchantment",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/199.jpg"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "202",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/200.jpg"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "203",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/201.jpg"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "204",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/202.jpg"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "205",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/203.jpg"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "206",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/204.jpg"
+			}
+		},
+		{
+			"name": "Wastes",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land",
+			"collector_number": "201",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/205.jpg"
+			}
+		},
+		{
+			"name": "Treasure",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Treasure",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/206.jpg"
+			}
+		},
+		{
+			"name": "Alien",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Alien",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/207.jpg"
+			}
+		},
+		{
+			"name": "Food",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Food",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/208.jpg"
+			}
+		},
+		{
+			"name": "Mutagen",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Mutagen",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/209.jpg"
+			}
+		},
+		{
+			"name": "Robot Minion 3-1",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Robot Minion",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/210.jpg"
+			}
+		},
+		{
+			"name": "Cat",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Cat",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/211.jpg"
+			}
+		},
+		{
+			"name": "Robot Minion 1-1",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Robot Minion",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/212.jpg"
+			}
+		},
+		{
+			"name": "Alien Minion",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Alien Minion",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/213.jpg"
+			}
+		},
+		{
+			"name": "Toy",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Toy",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/214.jpg"
+			}
+		},
+		{
+			"name": "Weapon",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Equipment",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/215.jpg"
+			}
+		},
+		{
+			"name": "Human",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Human",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/216.jpg"
+			}
+		},
+		{
+			"name": "Clue",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Clue",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/217.jpg"
+			}
+		},
+		{
+			"name": "Minion",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Minion",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/218.jpg"
+			}
+		},
+		{
+			"name": "Insect",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Insect",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/219.jpg"
+			}
+		},
+		{
+			"name": "Music",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment — Music",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/220.jpg"
+			}
+		},
+		{
+			"name": "Officer",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Officer",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/221.jpg"
+			}
+		},
+		{
+			"name": "Universes Beyond: Futurama Archetypes",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://crushcastles23.github.io/sets/FTR-files/img/222.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Dwight Conrad
+	2 Glab, DOOP President
+	2 Reverend Lionel Preacherbot
+	2 Pazuzu
+	2 Doomsday Device
+	2 Action Delivery Force Assemble!
+	2 Amy Wong
+	2 Dr. John Zoidberg
+	2 Cubert Farnsworth
+	2 The Hypnotoad
+	2 Not Sure If...
+	2 Shut Up and Take My Money!
+	2 Richard Nixon, Earth President
+	2 Mom, Corporate Overlord
+	2 Donbot, Legitimate Businessbot
+	2 The Robot Devil
+	2 Placeholder Black Rare 1
+	2 Placeholder Black Rare 2
+	2 Zapp Brannigan
+	2 LaBarbara Conrad
+	2 Lrrr, Omicronian Invader
+	2 Yancy Fry, Sr.
+	2 Wheel of Robots
+	2 Going All In
+	2 Kif Kroker
+	2 Scruffy the Janitor
+	2 Horrible Gelatinous Blob
+	2 Lars Filmore
+	2 Abuela Rodriguez
+	2 Placeholder Green Rare
+	2 Mom's Friendly Robot Factory
+	2 Placeholder Artifact Rare
+	2 The Forwards Time Machine
+	2 Destructor
+	2 The Nimbus
+	1 Hermes Conrad
+	1 Bender Bending Rodriguez
+	1 Professor Hubert Farnsworth
+	1 Turanga Leela
+	1 Philip J Fry
+	1 Bessie, Planet Express Ship
+	1 Lord Nibbler
+	1 Momon
+	1 The Last Encyclopod
+	1 Yivo
+	1 The White Hole
+[uncommon(3)]
+	4 Linda van Schoonhoven
+	4 Elzar, Celebrity Chef
+	4 Chief Singing Wind
+	4 Officer Smitty
+	4 Tinny Tim
+	4 Mrs. Fry, Distant But Loving
+	4 Yancy Fry, Unlucky Brother
+	4 Bender's Toolbox Torso
+	4 Electro-Tank Deployment
+	4 Delayed Teleportation Beam
+	4 Walt, the Genius Son
+	4 Dr. Cahill
+	4 Professor Katz
+	4 Ethan Bubblegum Tate
+	4 The Big Brain
+	4 Officer URL
+	4 Raoul Inglis
+	4 Evil? Twin
+	4 Blorgulax
+	4 Consult the Soulmate App
+	4 Larry, the Second Son
+	4 Leo Wong
+	4 Inez Wong
+	4 Abner Doubledeal
+	4 Robot Santa
+	4 Randy Munchnik
+	4 Project Satan, Were-Car
+	4 Restore the Backup from Hell
+	4 Sudden Evil Turn
+	4 Cash for Bones!
+	4 Igner, the Dumb Son
+	4 Slurms MacKenzie
+	4 Turanga Morris
+	4 Morbo, Anchor Alien
+	4 Clamps
+	4 The Borax Kid
+	4 Silicon Red
+	4 300 Big Boys
+	4 Peristent Ignition
+	4 Rock Alien
+	4 Turanga Munda
+	4 Hattie McDoogal
+	4 Joey Mousepad
+	4 Seymour Asses
+	4 Arachneon
+	4 Barbados Slim
+	4 Crushinator
+	4 Beneficially Parasitic Worms
+	4 Vine Crush
+	4 Commune with Old Folks
+	4 Scooty-Puff Sr
+	4 The Die of Power
+	4 Digital Finger Blaster
+	4 Eternium
+	4 Hermes, Grade 36 Bureaucrat
+	4 Bender the Infinite
+	4 Billionaire Bot
+	4 Fry, Man Out of Time
+	4 The Grand Midwife
+	4 Fishy Joe
+	4 Prof. Farnsworth, Inventor
+	4 Vyolet
+	4 Leela, Blernsball Beaner
+	4 Dr. Banjo
+[common(6)]
+	8 Blecch and Blazucchi
+	8 Harold Zoid
+	8 Flexo
+	8 Petunia
+	8 Buggalo Herd
+	8 Lovey Bear Factory
+	8 Robot Santa's Elves
+	8 Sunset Squad Hearse
+	8 Encase in Diamondium
+	8 Spheroid Aliens
+	8 Ghost in the Machine
+	8 Lucy Liu-Bot
+	8 Tornado in a Jar
+	8 Josh Gedgie
+	8 Trisolian Royal Guard
+	8 Matcluck, Hyper-Chicken
+	8 Dr Perception
+	8 Umbriel, Atlanta Belle
+	8 Infosquito
+	8 The Nasty in the Pasty
+	8 Expression of Disgust
+	8 Robotic Body Replacement
+	8 Nectar Pump Up
+	8 Cheap Robot Disguise
+	8 Freeze in a Tube
+	8 Hoverfish
+	8 Boxy Robot
+	8 Bone Vampire Hatchling
+	8 Swamp Hag
+	8 Grunka Lunkas
+	8 Space Bees
+	8 That Guy
+	8 Roberto
+	8 Hedonismbot
+	8 Brain Slug Infection
+	8 The Pain Monster
+	8 The Reanimator
+	8 Murder Spree
+	8 Hire a Temp
+	8 Wild Children
+	8 Nine, Madfellow
+	8 Hutch Waterfall
+	8 Free Waterfall, Sr.
+	8 Old Man Waterfall
+	8 Aggresive Kill-bots
+	8 Neptunian Yeti
+	8 Energy Being
+	8 Madhatterbot
+	8 Robot Santa's Heavy Artillery
+	8 Parasitical Pump Up
+	8 Perfectly Mirrored Combat
+	8 Bumble
+	8 El Chupanibre
+	8 Free Waterfall, Jr.
+	8 Frida Waterfall, Eco-Feminista
+	8 Bliss and Groovestick Waterfall
+	8 Sal, Blue Collar Worker
+	8 Amazonians
+	8 Slurm Queen
+	8 Refreshmentbot
+	8 Claw-Plach
+	8 D-roids
+	8 Robotic Upgrade
+	8 Popplers
+	8 Leg Mutant's Kick
+	8 Morgan Proctor, Grade 19
+	8 Dr. Ogden Wernstrom
+	8 Nudar, Grand Scammer
+	8 Digby, Nibblonian Chauffeur
+	8 Father Changstein El-Gamal
+	8 Vogel, Orphanarium Warden
+	8 Scoop Chang, Journeyman Journalist
+	8 Mayor C. Randall Poopenmeyer
+	8 Calculon, Soap Opera Actor
+	8 Guenter, Hyper-Intelligent
+	8 Central Bureaucracy
+	8 Sewers of New New York
+	8 Robot Hell
+	8 Squatter's Corners, WV
+	8 Cavern on the Green
+	8 Cave of Hopelessness
+	8 Planet Express Building
+	8 Robot Graveyard
+	8 Sun City
+	8 Lo'ihi Island
+	8 Da Vinci Spacecraft
+	8 Nibblonian Attack Ships
+	8 Statue of Remembrance
+	8 Vibrant Cityscape
+	8 The Neutral President
+[common | masterpiece(1)]
+	8 Blecch and Blazucchi
+	8 Harold Zoid
+	8 Flexo
+	8 Petunia
+	8 Buggalo Herd
+	8 Lovey Bear Factory
+	8 Robot Santa's Elves
+	8 Sunset Squad Hearse
+	8 Encase in Diamondium
+	8 Spheroid Aliens
+	8 Ghost in the Machine
+	8 Lucy Liu-Bot
+	8 Tornado in a Jar
+	8 Josh Gedgie
+	8 Trisolian Royal Guard
+	8 Matcluck, Hyper-Chicken
+	8 Dr Perception
+	8 Umbriel, Atlanta Belle
+	8 Infosquito
+	8 The Nasty in the Pasty
+	8 Expression of Disgust
+	8 Robotic Body Replacement
+	8 Nectar Pump Up
+	8 Cheap Robot Disguise
+	8 Freeze in a Tube
+	8 Hoverfish
+	8 Boxy Robot
+	8 Bone Vampire Hatchling
+	8 Swamp Hag
+	8 Grunka Lunkas
+	8 Space Bees
+	8 That Guy
+	8 Roberto
+	8 Hedonismbot
+	8 Brain Slug Infection
+	8 The Pain Monster
+	8 The Reanimator
+	8 Murder Spree
+	8 Hire a Temp
+	8 Wild Children
+	8 Nine, Madfellow
+	8 Hutch Waterfall
+	8 Free Waterfall, Sr.
+	8 Old Man Waterfall
+	8 Aggresive Kill-bots
+	8 Neptunian Yeti
+	8 Energy Being
+	8 Madhatterbot
+	8 Robot Santa's Heavy Artillery
+	8 Parasitical Pump Up
+	8 Perfectly Mirrored Combat
+	8 Bumble
+	8 El Chupanibre
+	8 Free Waterfall, Jr.
+	8 Frida Waterfall, Eco-Feminista
+	8 Bliss and Groovestick Waterfall
+	8 Sal, Blue Collar Worker
+	8 Amazonians
+	8 Slurm Queen
+	8 Refreshmentbot
+	8 Claw-Plach
+	8 D-roids
+	8 Robotic Upgrade
+	8 Popplers
+	8 Leg Mutant's Kick
+	8 Morgan Proctor, Grade 19
+	8 Dr. Ogden Wernstrom
+	8 Nudar, Grand Scammer
+	8 Digby, Nibblonian Chauffeur
+	8 Father Changstein El-Gamal
+	8 Vogel, Orphanarium Warden
+	8 Scoop Chang, Journeyman Journalist
+	8 Mayor C. Randall Poopenmeyer
+	8 Calculon, Soap Opera Actor
+	8 Guenter, Hyper-Intelligent
+	8 Central Bureaucracy
+	8 Sewers of New New York
+	8 Robot Hell
+	8 Squatter's Corners, WV
+	8 Cavern on the Green
+	8 Cave of Hopelessness
+	8 Planet Express Building
+	8 Robot Graveyard
+	8 Sun City
+	8 Lo'ihi Island
+	8 Da Vinci Spacecraft
+	8 Nibblonian Attack Ships
+	8 Statue of Remembrance
+	8 Vibrant Cityscape
+	8 The Neutral President
+[foil(1)]
+	12 Blecch and Blazucchi
+	12 Harold Zoid
+	12 Flexo
+	12 Petunia
+	12 Buggalo Herd
+	12 Lovey Bear Factory
+	12 Robot Santa's Elves
+	12 Sunset Squad Hearse
+	12 Encase in Diamondium
+	12 Spheroid Aliens
+	12 Ghost in the Machine
+	12 Lucy Liu-Bot
+	12 Tornado in a Jar
+	12 Josh Gedgie
+	12 Trisolian Royal Guard
+	12 Matcluck, Hyper-Chicken
+	12 Dr Perception
+	12 Umbriel, Atlanta Belle
+	12 Infosquito
+	12 The Nasty in the Pasty
+	12 Expression of Disgust
+	12 Robotic Body Replacement
+	12 Nectar Pump Up
+	12 Cheap Robot Disguise
+	12 Freeze in a Tube
+	12 Hoverfish
+	12 Boxy Robot
+	12 Bone Vampire Hatchling
+	12 Swamp Hag
+	12 Grunka Lunkas
+	12 Space Bees
+	12 That Guy
+	12 Roberto
+	12 Hedonismbot
+	12 Brain Slug Infection
+	12 The Pain Monster
+	12 The Reanimator
+	12 Murder Spree
+	12 Hire a Temp
+	12 Wild Children
+	12 Nine, Madfellow
+	12 Hutch Waterfall
+	12 Free Waterfall, Sr.
+	12 Old Man Waterfall
+	12 Aggresive Kill-bots
+	12 Neptunian Yeti
+	12 Energy Being
+	12 Madhatterbot
+	12 Robot Santa's Heavy Artillery
+	12 Parasitical Pump Up
+	12 Perfectly Mirrored Combat
+	12 Bumble
+	12 El Chupanibre
+	12 Free Waterfall, Jr.
+	12 Frida Waterfall, Eco-Feminista
+	12 Bliss and Groovestick Waterfall
+	12 Sal, Blue Collar Worker
+	12 Amazonians
+	12 Slurm Queen
+	12 Refreshmentbot
+	12 Claw-Plach
+	12 D-roids
+	12 Robotic Upgrade
+	12 Popplers
+	12 Leg Mutant's Kick
+	12 Morgan Proctor, Grade 19
+	12 Dr. Ogden Wernstrom
+	12 Nudar, Grand Scammer
+	12 Digby, Nibblonian Chauffeur
+	12 Father Changstein El-Gamal
+	12 Vogel, Orphanarium Warden
+	12 Scoop Chang, Journeyman Journalist
+	12 Mayor C. Randall Poopenmeyer
+	12 Calculon, Soap Opera Actor
+	12 Guenter, Hyper-Intelligent
+	12 Central Bureaucracy
+	12 Sewers of New New York
+	12 Robot Hell
+	12 Squatter's Corners, WV
+	12 Cavern on the Green
+	12 Cave of Hopelessness
+	12 Planet Express Building
+	12 Robot Graveyard
+	12 Sun City
+	12 Lo'ihi Island
+	12 Da Vinci Spacecraft
+	12 Nibblonian Attack Ships
+	12 Statue of Remembrance
+	12 Vibrant Cityscape
+	12 The Neutral President
+	6 Linda van Schoonhoven
+	6 Elzar, Celebrity Chef
+	6 Chief Singing Wind
+	6 Officer Smitty
+	6 Tinny Tim
+	6 Mrs. Fry, Distant But Loving
+	6 Yancy Fry, Unlucky Brother
+	6 Bender's Toolbox Torso
+	6 Electro-Tank Deployment
+	6 Delayed Teleportation Beam
+	6 Walt, the Genius Son
+	6 Dr. Cahill
+	6 Professor Katz
+	6 Ethan Bubblegum Tate
+	6 The Big Brain
+	6 Officer URL
+	6 Raoul Inglis
+	6 Evil? Twin
+	6 Blorgulax
+	6 Consult the Soulmate App
+	6 Larry, the Second Son
+	6 Leo Wong
+	6 Inez Wong
+	6 Abner Doubledeal
+	6 Robot Santa
+	6 Randy Munchnik
+	6 Project Satan, Were-Car
+	6 Restore the Backup from Hell
+	6 Sudden Evil Turn
+	6 Cash for Bones!
+	6 Igner, the Dumb Son
+	6 Slurms MacKenzie
+	6 Turanga Morris
+	6 Morbo, Anchor Alien
+	6 Clamps
+	6 The Borax Kid
+	6 Silicon Red
+	6 300 Big Boys
+	6 Peristent Ignition
+	6 Rock Alien
+	6 Turanga Munda
+	6 Hattie McDoogal
+	6 Joey Mousepad
+	6 Seymour Asses
+	6 Arachneon
+	6 Barbados Slim
+	6 Crushinator
+	6 Beneficially Parasitic Worms
+	6 Vine Crush
+	6 Commune with Old Folks
+	6 Scooty-Puff Sr
+	6 The Die of Power
+	6 Digital Finger Blaster
+	6 Eternium
+	6 Hermes, Grade 36 Bureaucrat
+	6 Bender the Infinite
+	6 Billionaire Bot
+	6 Fry, Man Out of Time
+	6 The Grand Midwife
+	6 Fishy Joe
+	6 Prof. Farnsworth, Inventor
+	6 Vyolet
+	6 Leela, Blernsball Beaner
+	6 Dr. Banjo
+	2 Dwight Conrad
+	2 Glab, DOOP President
+	2 Reverend Lionel Preacherbot
+	2 Pazuzu
+	2 Doomsday Device
+	2 Action Delivery Force Assemble!
+	2 Amy Wong
+	2 Dr. John Zoidberg
+	2 Cubert Farnsworth
+	2 The Hypnotoad
+	2 Not Sure If...
+	2 Shut Up and Take My Money!
+	2 Richard Nixon, Earth President
+	2 Mom, Corporate Overlord
+	2 Donbot, Legitimate Businessbot
+	2 The Robot Devil
+	2 Placeholder Black Rare 1
+	2 Placeholder Black Rare 2
+	2 Zapp Brannigan
+	2 LaBarbara Conrad
+	2 Lrrr, Omicronian Invader
+	2 Yancy Fry, Sr.
+	2 Wheel of Robots
+	2 Going All In
+	2 Kif Kroker
+	2 Scruffy the Janitor
+	2 Horrible Gelatinous Blob
+	2 Lars Filmore
+	2 Abuela Rodriguez
+	2 Placeholder Green Rare
+	2 Mom's Friendly Robot Factory
+	2 Placeholder Artifact Rare
+	2 The Forwards Time Machine
+	2 Destructor
+	2 The Nimbus
+	1 Hermes Conrad
+	1 Bender Bending Rodriguez
+	1 Professor Hubert Farnsworth
+	1 Turanga Leela
+	1 Philip J Fry
+	1 Bessie, Planet Express Ship
+	1 Lord Nibbler
+	1 Momon
+	1 The Last Encyclopod
+	1 Yivo
+	1 The White Hole
+[wildcard(1)]
+	6 Blecch and Blazucchi
+	6 Harold Zoid
+	6 Flexo
+	6 Petunia
+	6 Buggalo Herd
+	6 Lovey Bear Factory
+	6 Robot Santa's Elves
+	6 Sunset Squad Hearse
+	6 Encase in Diamondium
+	6 Spheroid Aliens
+	6 Ghost in the Machine
+	6 Lucy Liu-Bot
+	6 Tornado in a Jar
+	6 Josh Gedgie
+	6 Trisolian Royal Guard
+	6 Matcluck, Hyper-Chicken
+	6 Dr Perception
+	6 Umbriel, Atlanta Belle
+	6 Infosquito
+	6 The Nasty in the Pasty
+	6 Expression of Disgust
+	6 Robotic Body Replacement
+	6 Nectar Pump Up
+	6 Cheap Robot Disguise
+	6 Freeze in a Tube
+	6 Hoverfish
+	6 Boxy Robot
+	6 Bone Vampire Hatchling
+	6 Swamp Hag
+	6 Grunka Lunkas
+	6 Space Bees
+	6 That Guy
+	6 Roberto
+	6 Hedonismbot
+	6 Brain Slug Infection
+	6 The Pain Monster
+	6 The Reanimator
+	6 Murder Spree
+	6 Hire a Temp
+	6 Wild Children
+	6 Nine, Madfellow
+	6 Hutch Waterfall
+	6 Free Waterfall, Sr.
+	6 Old Man Waterfall
+	6 Aggresive Kill-bots
+	6 Neptunian Yeti
+	6 Energy Being
+	6 Madhatterbot
+	6 Robot Santa's Heavy Artillery
+	6 Parasitical Pump Up
+	6 Perfectly Mirrored Combat
+	6 Bumble
+	6 El Chupanibre
+	6 Free Waterfall, Jr.
+	6 Frida Waterfall, Eco-Feminista
+	6 Bliss and Groovestick Waterfall
+	6 Sal, Blue Collar Worker
+	6 Amazonians
+	6 Slurm Queen
+	6 Refreshmentbot
+	6 Claw-Plach
+	6 D-roids
+	6 Robotic Upgrade
+	6 Popplers
+	6 Leg Mutant's Kick
+	6 Morgan Proctor, Grade 19
+	6 Dr. Ogden Wernstrom
+	6 Nudar, Grand Scammer
+	6 Digby, Nibblonian Chauffeur
+	6 Father Changstein El-Gamal
+	6 Vogel, Orphanarium Warden
+	6 Scoop Chang, Journeyman Journalist
+	6 Mayor C. Randall Poopenmeyer
+	6 Calculon, Soap Opera Actor
+	6 Guenter, Hyper-Intelligent
+	6 Central Bureaucracy
+	6 Sewers of New New York
+	6 Robot Hell
+	6 Squatter's Corners, WV
+	6 Cavern on the Green
+	6 Cave of Hopelessness
+	6 Planet Express Building
+	6 Robot Graveyard
+	6 Sun City
+	6 Lo'ihi Island
+	6 Da Vinci Spacecraft
+	6 Nibblonian Attack Ships
+	6 Statue of Remembrance
+	6 Vibrant Cityscape
+	6 The Neutral President
+	15 Linda van Schoonhoven
+	15 Elzar, Celebrity Chef
+	15 Chief Singing Wind
+	15 Officer Smitty
+	15 Tinny Tim
+	15 Mrs. Fry, Distant But Loving
+	15 Yancy Fry, Unlucky Brother
+	15 Bender's Toolbox Torso
+	15 Electro-Tank Deployment
+	15 Delayed Teleportation Beam
+	15 Walt, the Genius Son
+	15 Dr. Cahill
+	15 Professor Katz
+	15 Ethan Bubblegum Tate
+	15 The Big Brain
+	15 Officer URL
+	15 Raoul Inglis
+	15 Evil? Twin
+	15 Blorgulax
+	15 Consult the Soulmate App
+	15 Larry, the Second Son
+	15 Leo Wong
+	15 Inez Wong
+	15 Abner Doubledeal
+	15 Robot Santa
+	15 Randy Munchnik
+	15 Project Satan, Were-Car
+	15 Restore the Backup from Hell
+	15 Sudden Evil Turn
+	15 Cash for Bones!
+	15 Igner, the Dumb Son
+	15 Slurms MacKenzie
+	15 Turanga Morris
+	15 Morbo, Anchor Alien
+	15 Clamps
+	15 The Borax Kid
+	15 Silicon Red
+	15 300 Big Boys
+	15 Peristent Ignition
+	15 Rock Alien
+	15 Turanga Munda
+	15 Hattie McDoogal
+	15 Joey Mousepad
+	15 Seymour Asses
+	15 Arachneon
+	15 Barbados Slim
+	15 Crushinator
+	15 Beneficially Parasitic Worms
+	15 Vine Crush
+	15 Commune with Old Folks
+	15 Scooty-Puff Sr
+	15 The Die of Power
+	15 Digital Finger Blaster
+	15 Eternium
+	15 Hermes, Grade 36 Bureaucrat
+	15 Bender the Infinite
+	15 Billionaire Bot
+	15 Fry, Man Out of Time
+	15 The Grand Midwife
+	15 Fishy Joe
+	15 Prof. Farnsworth, Inventor
+	15 Vyolet
+	15 Leela, Blernsball Beaner
+	15 Dr. Banjo
+	7 Dwight Conrad
+	7 Glab, DOOP President
+	7 Reverend Lionel Preacherbot
+	7 Pazuzu
+	7 Doomsday Device
+	7 Action Delivery Force Assemble!
+	7 Amy Wong
+	7 Dr. John Zoidberg
+	7 Cubert Farnsworth
+	7 The Hypnotoad
+	7 Not Sure If...
+	7 Shut Up and Take My Money!
+	7 Richard Nixon, Earth President
+	7 Mom, Corporate Overlord
+	7 Donbot, Legitimate Businessbot
+	7 The Robot Devil
+	7 Placeholder Black Rare 1
+	7 Placeholder Black Rare 2
+	7 Zapp Brannigan
+	7 LaBarbara Conrad
+	7 Lrrr, Omicronian Invader
+	7 Yancy Fry, Sr.
+	7 Wheel of Robots
+	7 Going All In
+	7 Kif Kroker
+	7 Scruffy the Janitor
+	7 Horrible Gelatinous Blob
+	7 Lars Filmore
+	7 Abuela Rodriguez
+	7 Placeholder Green Rare
+	7 Mom's Friendly Robot Factory
+	7 Placeholder Artifact Rare
+	7 The Forwards Time Machine
+	7 Destructor
+	7 The Nimbus
+	4 Hermes Conrad
+	4 Bender Bending Rodriguez
+	4 Professor Hubert Farnsworth
+	4 Turanga Leela
+	4 Philip J Fry
+	4 Bessie, Planet Express Ship
+	4 Lord Nibbler
+	4 Momon
+	4 The Last Encyclopod
+	4 Yivo
+	4 The White Hole
